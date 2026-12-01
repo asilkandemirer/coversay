@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kapak Atölyesi</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script>
+</head>
+<body>
+<div class="shell">
+<nav class="rail" aria-label="Gezinme">
+<button data-view="work" aria-label="Çalışma Alanı" title="Çalışma Alanı">⌂</button>
+<button data-view="benchmark" aria-label="Benchmark" title="Benchmark">▤</button>
+<button data-view="market" aria-label="Çok Satanlar" title="Çok Satanlar">↗</button>
+<button class="settings-icon" data-view="settings" aria-label="Ayarlar" title="Ayarlar">⚙</button>
+</nav>
+<aside class="projects"><h1>Kapak Atölyesi</h1><button id="new">＋ Yeni çalışma</button><h2>Çalışma</h2><button id="project" data-view="work">Yeni kitap</button></aside>
+<main id="work" class="workspace">
+<section class="chat">
+<header><h2 id="chat-title">Yeni kitap</h2></header>
+<div id="messages" class="messages" aria-live="polite"></div>
+<form id="composer">
+<button id="attach" type="button" aria-label="Dosya ekle" title="Dosya ekle">＋</button>
+<input id="files" type="file" accept=".txt,.md,image/*" multiple hidden>
+<textarea id="message" aria-label="Mesaj" placeholder="Kitabından bahset…" rows="1"></textarea>
+<button type="submit" aria-label="Gönder" title="Gönder">↑</button>
+</form>
+</section>
+<aside class="details"><h2>Proje ayrıntıları</h2><section id="attachments"></section><section id="decisions"></section><section id="agents"></section></aside>
+</main>
+<main id="benchmark" class="page" hidden><h2>Benchmark</h2><form id="filters"><label>Ara <input id="search" type="search" placeholder="Kitap, teknik veya tasarımcı"></label><label>Kategori <select id="genre"><option value="">Tümü</option></select></label></form><p id="count" role="status"></p><div id="catalog" class="catalog"></div></main>
+<main id="market" class="page" hidden><h2>Çok Satanlar</h2><p>Yakında</p></main>
+<main id="settings" class="page" hidden><h2>Ayarlar</h2>
+<form id="preferences"><label>Arayüz dili <select id="language"><option value="tr">Türkçe</option><option value="en">English</option></select></label><label>OpenAI API anahtarı <input id="api-key" type="password" autocomplete="off" placeholder="Oturum için ekle"></label><fieldset><legend>Stil tercihleri · en fazla 3</legend><div id="styles"></div></fieldset><button>Kaydet</button><p id="settings-status" role="status"></p></form>
+<section><h3>Yerel veri</h3><p>Sohbet bu tarayıcıda saklanır. Ek dosyalar açık oturumda tutulur.</p><button id="clear">Yerel çalışma verisini sil</button></section>
+<section><h3>Personalar</h3><div id="personas"></div></section>
+</main>
+</div></body></html>

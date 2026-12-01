@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "global": [
+    "Produce a flat, full-bleed portrait illustration with a 2:3 composition, suitable for use behind typography.",
+    "Use one dominant focal point and preserve clear figure-ground separation at thumbnail scale.",
+    "Keep the top third and bottom sixth low-detail for separately typeset title and author. Keep the main motif away from both areas.",
+    "Use no letters, words, signatures, logos, borders, watermarks, book spines or product mockups.",
+    "Build a new visual metaphor from the user's subject. Do not recreate any existing book cover, distinctive motif or composition."
+  ],
+  "directions": [
+    {"id":"symbol","label":"Tek simge","tags":["tek simge","negatif alan","kontrast"],"prompt":"Use one bold original silhouette or object as a metaphor, in a restrained palette. Emphasize its contour against a calm field.","source":"https://www.moma.org/collection/works/4824"},
+    {"id":"grid","label":"Tipografik modernizm","tags":["ızgara","tipografik","bölünmüş"],"prompt":"Organize a few asymmetric geometric modules on a clear underlying grid. Keep text zones calm and use strong tonal hierarchy.","source":"https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf#page=103"},
+    {"id":"montage","label":"Konstrüktivist montaj","tags":["çapraz","kolaj","katman"],"prompt":"Build tension through one decisive diagonal and the collision of two materially different forms. Limit the palette to three major tones.","source":"https://www.moma.org/calendar/exhibitions/5072"},
+    {"id":"surreal","label":"Sürreal karşılaşma","tags":["sürreal","düşsel","portre"],"prompt":"Stage one impossible yet legible encounter between familiar, story-specific forms. Use calm surroundings and preserve a clear silhouette.","source":"https://www.moma.org/artists/3692"},
+    {"id":"pattern","label":"Ritim ve desen","tags":["desen","ritim","çerçeve"],"prompt":"Repeat a simple story-specific shape with a few deliberate variations. Leave the cover's type areas and one focal clearing quiet.","source":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/"},
+    {"id":"painting","label":"Resim ve atmosfer","tags":["tablo","manzara","doku"],"prompt":"Use a painterly scene with one purposeful mass of light or shadow. Simplify peripheral detail and let texture communicate mood.","source":"https://standardebooks.org/contribute/how-tos/how-to-choose-and-create-a-cover-image"},
+    {"id":"geometry","label":"Bauhaus geometrisi","tags":["tek simge","ızgara","kontrast"],"prompt":"Use elementary circles, bars or planes with balanced asymmetry and an economical but vivid palette. Let the geometry serve the subject.","source":"https://www.moma.org/collection/works/5101"}
+  ]
+}

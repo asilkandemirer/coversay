@@ -1,0 +1,574 @@
+[
+  {
+    "id": "the_road",
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "designer": "David Pearson",
+    "isbn": "330513001",
+    "source": "https://bookcoverarchive.com/book/the_road",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/bcbee5e96888601680b846ea29586dd2e9f6a369-325x500.jpg",
+    "genre": "edebi",
+    "tags": [
+      "karanlık",
+      "tipografik",
+      "doku"
+    ],
+    "observation": "Yıpranmış büyük harfler yüzeyi dolduruyor. Başlık ölçekte öne çıkarken doku hem harfleri hem zemini birleştiriyor.",
+    "transfer": "Atmosferi başlık harflerinin malzeme hissine taşı. Küçük boyutta harf gövdelerini açık tut.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the_road_oprahs_book_club",
+    "title": "The Road (Oprah's Book Club)",
+    "author": "Cormac McCarthy",
+    "designer": "John Gall",
+    "publisher": "Vintage",
+    "isbn": "307387895",
+    "source": "https://bookcoverarchive.com/book/the_road_oprahs_book_club",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/fc9bb5d5c364558005507e9f428b03f2939dbd19-322x500.jpg",
+    "genre": "edebi",
+    "tags": [
+      "karanlık",
+      "tipografik",
+      "negatif alan"
+    ],
+    "observation": "Koyu zeminde açık serif başlık, soluk yazar adı ve ayrı rozet üç okuma düzeyi kuruyor.",
+    "transfer": "Başlığı açıklık farkıyla öne çıkar. İkincil bilgiyi bağımsız bir blokta tut.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "kafka_on_the_shore",
+    "title": "Kafka on the Shore",
+    "author": "Haruki Murakami",
+    "designer": "John Gall",
+    "publisher": "Vintage",
+    "isbn": "1400079276",
+    "source": "https://bookcoverarchive.com/book/kafka_on_the_shore",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/f4af8435d3a4cf6a94fb4b1da0135843e9f6c4c2-324x500.jpg",
+    "genre": "edebi",
+    "tags": [
+      "düşsel",
+      "fotoğraf",
+      "kolaj"
+    ],
+    "observation": "Yakın portre ile gözlük camındaki farklı manzara aynı bakışta iki düzlem açıyor.",
+    "transfer": "Gündelik bir nesnenin içinde ikinci bir mekân göstererek gerilimi kur.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the_trial",
+    "title": "The Trial",
+    "author": "Franz Kafka",
+    "designer": "Mother",
+    "publisher": "Penguin Classics",
+    "isbn": "141182903",
+    "source": "https://bookcoverarchive.com/book/the_trial",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/480b782b80842cdedc55d50533c5537e56b5721f-328x500.jpg",
+    "genre": "edebi",
+    "tags": [
+      "karanlık",
+      "portre",
+      "sürreal"
+    ],
+    "observation": "Gözleri örtülü monokrom portre ve düzensiz harfler bakışı figürün yüzünde topluyor.",
+    "transfer": "Yüzdeki tek beklenmedik müdahaleyi kapaktaki ana soru olarak kullan.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the_great_wall_of_china",
+    "title": "The Great Wall of China",
+    "author": "Franz Kafka",
+    "designer": "Mother",
+    "publisher": "Penguin Classics",
+    "isbn": "141186461",
+    "source": "https://bookcoverarchive.com/book/the_great_wall_of_china",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/159c298a068ad370a0ff97ae19e100c66e37fe95-301x500.jpg",
+    "genre": "edebi",
+    "tags": [
+      "karanlık",
+      "portre",
+      "sürreal"
+    ],
+    "observation": "Boynuzla birleşen figür alt bölümde yoğunlaşıyor. Üstte el yazısı karakterli başlık alanı kalıyor.",
+    "transfer": "Figürün jestiyle başlığı ayrı alanlara yerleştir ve bir çarpıcı nesneyi öne çıkar.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "reappraisals",
+    "title": "Reappraisals",
+    "author": "Tony Judt",
+    "designer": "Darren Haggar",
+    "publisher": "Penguin",
+    "isbn": "1594201366",
+    "source": "https://bookcoverarchive.com/book/reappraisals",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/c6beba443692886a8935f1821d0064b156832371-315x500.jpg",
+    "genre": "kurgu-dışı",
+    "tags": [
+      "belgesel",
+      "fotoğraf",
+      "ızgara"
+    ],
+    "observation": "Arşiv fotoğrafını yatay sınır güçlü serif tipografiden ayırıyor. Yazar adı içerik hiyerarşisini taşıyor.",
+    "transfer": "Görüntünün bağlamını koruyan net bir metin bandı kur.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "area-x",
+    "title": "Area X",
+    "author": "Jeff VanderMeer",
+    "designer": "Rodrigo Corral",
+    "publisher": "Farrar, Straus and Giroux",
+    "isbn": "374261172",
+    "source": "https://bookcoverarchive.com/book/area-x",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/61e347594e6ee2ed613027b213a0d2be9eace3e3-1400x1862.jpg",
+    "genre": "bilimkurgu",
+    "tags": [
+      "tek simge",
+      "çapraz",
+      "kolaj"
+    ],
+    "observation": "Kırmızı çapraz form ile bitki silueti birbirinin sınırını bozuyor. Saldırgan açı ve organik kontur gerilim yaratıyor.",
+    "transfer": "İki farklı malzeme davranışını tek okunur siluette çarpıştır.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "chip_kidd_book_one",
+    "title": "Chip Kidd: Book One",
+    "author": "Chip Kidd™",
+    "designer": "Mark Melnick",
+    "publisher": "Rizzoli",
+    "isbn": "847827488",
+    "source": "https://bookcoverarchive.com/book/chip_kidd_book_one",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/4e0fb43ed57069c7f55fc0a512abfe3820fec7b0-340x258.jpg",
+    "genre": "kurgu-dışı",
+    "tags": [
+      "fotoğraf",
+      "meta",
+      "tipografik"
+    ],
+    "observation": "Ellerde tutulan açık kitap görseli kapağın konusunu kapağın içinde gösteriyor.",
+    "transfer": "Konuya ait bir aracı kompozisyonun metaforu yap.",
+    "rights": "reference_link",
+    "view": "product_photo"
+  },
+  {
+    "id": "lost-lambs",
+    "title": "Lost Lambs",
+    "author": "Madeline Cash",
+    "designer": "Gretchen Achilles",
+    "publisher": "Farrar, Straus and Giroux",
+    "isbn": "9780374619237",
+    "source": "https://bookcoverarchive.com/book/lost-lambs",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/lost-lambs-1791744389947.jpg",
+    "genre": "edebi",
+    "tags": [
+      "samimi",
+      "el yazısı",
+      "negatif alan"
+    ],
+    "observation": "Sarı boşlukta dağınık el yazısı ve küçük çizim samimi bir ölçek ve ses kuruyor.",
+    "transfer": "Çizgi kusurunu tutarlı bir ritme bağla. Başlığı küçülterek okunurluğu dene.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "on-the-calculation-of-volume-book-i",
+    "title": "On the Calculation of Volume (Book I)",
+    "author": "Solvej Balle",
+    "designer": "Matt Dorfman",
+    "publisher": "New Directions Publishing Corporation",
+    "isbn": "9780811237253",
+    "source": "https://bookcoverarchive.com/book/on-the-calculation-of-volume-book-i",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/on-the-calculation-of-volume-book-i-1791344185924.jpg",
+    "genre": "edebi",
+    "tags": [
+      "düşsel",
+      "tek simge",
+      "negatif alan"
+    ],
+    "observation": "Yeşil boşlukta titreşen oval renk kütlesi var. İnce yazı onu çevreliyor.",
+    "transfer": "Soyut bir odak oluştur. Başlığı sade ve bağımsız tutarak küçük boyutu güvenceye al.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "hold-everything-dear-dispatches-on-survival-and-resistance",
+    "title": "Hold Everything Dear: Dispatches on Survival and Resistance",
+    "author": "John Berger",
+    "designer": "Thomas Colligan",
+    "publisher": "Verso Books",
+    "isbn": "9781804298251",
+    "source": "https://bookcoverarchive.com/book/hold-everything-dear-dispatches-on-survival-and-resistance",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/hold-everything-dear-dispatches-on-survival-and-resistance-1790965992158.jpg",
+    "genre": "kurgu-dışı",
+    "tags": [
+      "tek simge",
+      "negatif alan",
+      "kontrast"
+    ],
+    "observation": "Siyah ağaç kütlesinde bir sarı nokta, açık zeminde tek vurgu yaratıyor.",
+    "transfer": "Paletin en belirgin rengini tek bir anlatı ayrıntısına ayır.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the-copenhagen-trilogy-childhood-youth-dependency",
+    "title": "The Copenhagen Trilogy: Childhood, Youth, Dependency",
+    "author": "Tove Ditlevsen",
+    "designer": "Na Kim",
+    "publisher": "Farrar, Straus & Giroux",
+    "isbn": "9780374602390",
+    "source": "https://bookcoverarchive.com/book/the-copenhagen-trilogy-childhood-youth-dependency",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/the-copenhagen-trilogy-childhood-youth-dependency-1790705390510.jpg",
+    "genre": "anı",
+    "tags": [
+      "portre",
+      "kolaj",
+      "katman"
+    ],
+    "observation": "Kesilmiş göz katmanı ile alt portre çakışıyor. Yüzün bir bölümü tanıdık kalırken bakış bölünüyor.",
+    "transfer": "Tek yüz üzerinde zaman veya kimlik ayrımını sınırlı bir kesitle anlat.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "laserwriter-ii",
+    "title": "LaserWriter II",
+    "author": "Tamara Shopsin",
+    "designer": "Tamara Shopsin",
+    "publisher": "Farrar,Straus and Giroux",
+    "isbn": "9780374602574",
+    "source": "https://bookcoverarchive.com/book/laserwriter-ii",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/662a3e4a13cb6eea1862a0560698ae63cbdc29e0-667x1000.jpg",
+    "genre": "edebi",
+    "tags": [
+      "ızgara",
+      "desen",
+      "tipografik"
+    ],
+    "observation": "Baskı testlerini çağrıştıran griler, çizgiler ve ölçekler modüler bir yüzey oluşturuyor.",
+    "transfer": "Konunun üretim aracının görsel dilini soyut bir ızgaraya dönüştür.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the-ghost-sequences",
+    "title": "The Ghost Sequences",
+    "author": "A. C. Wise",
+    "designer": "Vince Haig",
+    "publisher": "Undertow Publications",
+    "source": "https://bookcoverarchive.com/book/the-ghost-sequences",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/52e46d6218b203675edf1beb94070f6bcf938edc-1650x2550.jpg",
+    "genre": "korku",
+    "tags": [
+      "tek simge",
+      "karanlık",
+      "kontrast"
+    ],
+    "observation": "Beyaz kafatasının boşlukları, neredeyse siyah zemin üzerinde sert bir odak oluşturuyor.",
+    "transfer": "Küçük boyutta tanınan bir siluet seç. İnce metni yüksek kontrastlı bölgeye al.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "tyll",
+    "title": "Tyll",
+    "author": "Daniel Kehlmann",
+    "designer": "Tyler Comrie",
+    "source": "https://bookcoverarchive.com/book/tyll",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/6ba04307f774a6e9862adf116d0dd5cdcf926438-1688x2550.jpg",
+    "genre": "edebi",
+    "tags": [
+      "negatif alan",
+      "tek simge",
+      "karanlık"
+    ],
+    "observation": "Koyu yüz siluetinin içindeki ince çizgi ve beyaz figür ölçek gerilimi kuruyor.",
+    "transfer": "Bir büyük sessiz kütle ile bir küçük açık işaret arasında gerilim üret.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "nature-and-value",
+    "title": "Nature and Value",
+    "author": "Akeel Bilgrami",
+    "designer": "JuliaKushnirsky",
+    "source": "https://bookcoverarchive.com/book/nature-and-value",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/f98ea737eee1ea28e19c0d588946b258b49c437a-1622x2449.jpg",
+    "genre": "kurgu-dışı",
+    "tags": [
+      "manzara",
+      "ızgara",
+      "kontrast"
+    ],
+    "observation": "Renkli başlık ve yazar blokları koyu manzarayı çerçeveliyor. Her bilgi düzeyi kendi zemini üzerinde duruyor.",
+    "transfer": "Fotoğrafı ve yazıyı ayrı ton alanlarında düzenle.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the-everlasting",
+    "title": "The Everlasting",
+    "author": "Katy Simpson Smith",
+    "designer": "Robin Bilardello",
+    "isbn": "9780062873644",
+    "source": "https://bookcoverarchive.com/book/the-everlasting",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/ddcf4928dcef9cf6df519137300d27354d07788a-2796x4228.jpg",
+    "genre": "edebi",
+    "tags": [
+      "heykel",
+      "kolaj",
+      "kontrast"
+    ],
+    "observation": "Floresan figürlerin üst üste binmesi ve kırmızı zemin, merkezi dikey hareket kuruyor.",
+    "transfer": "Zaman veya çatışmayı farklı renklerde iç içe geçen kütlelerle anlat.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "dead-astronauts",
+    "title": "Dead Astronauts",
+    "author": "Jeff VanderMeer",
+    "designer": "Rodrigo Corral",
+    "isbn": "978-0374276805",
+    "source": "https://bookcoverarchive.com/book/dead-astronauts",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/265585cbedd88a33c83c203ef7633157fb50a495-1500x2250.jpg",
+    "genre": "bilimkurgu",
+    "tags": [
+      "doku",
+      "katman",
+      "tipografik"
+    ],
+    "observation": "Renk saçılması ve dikey kaymalar tekrarlanıyor. Beyaz başlık yoğun yüzey üzerinde sabit kalıyor.",
+    "transfer": "Görüntüyü bozarken metin için istikrarlı, yüksek kontrastlı alanı koru.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the-psychopath-test",
+    "title": "The Psychopath Test",
+    "designer": "Matt Dorfman",
+    "publisher": "Riverhead Books",
+    "isbn": "978-1594485756",
+    "source": "https://bookcoverarchive.com/book/the-psychopath-test",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/f0f72c244c6579d43c7e9eb76d5e0760d346af19-745x1122.jpg",
+    "genre": "kurgu-dışı",
+    "tags": [
+      "bölünmüş",
+      "kolaj",
+      "kontrast"
+    ],
+    "observation": "Kırık dikey sınır, sakin beyaz yüzeyi sarı ve çizgili yüzeyle bölüyor.",
+    "transfer": "Konu içindeki iki bilgi rejimini açık bir yüzey farkıyla göster.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "1000-black-umbrellas",
+    "title": "1000 Black Umbrellas",
+    "author": "Daniel McGinn",
+    "designer": "Jennifer Heuer",
+    "publisher": "Columbia University Press",
+    "isbn": "231158564",
+    "source": "https://bookcoverarchive.com/book/1000-black-umbrellas",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/e1d128c7984c983270e24299c926ecf34b96d92d-384x595.jpg",
+    "genre": "şiir",
+    "tags": [
+      "desen",
+      "ritim",
+      "kontrast"
+    ],
+    "observation": "Siyah dairesel biçimler tekrar ediyor. Aralarındaki küçük bozulmalar yüzeye hareket veriyor.",
+    "transfer": "Tekrarlanan birimde birkaç kontrollü sapma kullan. Başlığı ayrı zemin bölgesinde tut.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "time-travel-a-history",
+    "title": "Time Travel: A History",
+    "author": "James Gleick",
+    "designer": "Peter Mendelsund",
+    "source": "https://bookcoverarchive.com/book/time-travel-a-history",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/897bfd0e810e8c921d3d68b26fc68d2f40bd966a-1045x1291.jpg",
+    "genre": "kurgu-dışı",
+    "tags": [
+      "negatif alan",
+      "tipografik",
+      "ritim"
+    ],
+    "observation": "İnce dikey çizgiler ve farklı dizgi konumları karanlık zeminde zaman dizisini çağrıştırıyor.",
+    "transfer": "Soyut kavramı az sayıda aralıklı işaretle görünür kıl. Ton farkını mobil boyutta ölç.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "black-transparency-the-right-to-know-in-the-age-of-mass-surveillance",
+    "title": "Black Transparency: The Right to Know in the Age of Mass Surveillance",
+    "author": "Metahaven",
+    "designer": "Metahaven",
+    "publisher": "Sternberg Press",
+    "source": "https://bookcoverarchive.com/book/black-transparency-the-right-to-know-in-the-age-of-mass-surveillance",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/5519c1e9502151dd081b4141e548a38517120a97-364x569.jpg",
+    "genre": "kurgu-dışı",
+    "tags": [
+      "katman",
+      "desen",
+      "tipografik"
+    ],
+    "observation": "Tekrarlanan başlık dizisi üzerinde dairesel pencereler kesinti yaratıyor.",
+    "transfer": "İçerikteki açığa çıkarma veya gizleme fikrini örtüşme ile işle.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the-sellout",
+    "title": "The Sellout",
+    "author": "Paul Beatty",
+    "designer": "Rodrigo Corral",
+    "publisher": "Farrar, Straus and Giroux",
+    "isbn": "374260508",
+    "source": "https://bookcoverarchive.com/book/the-sellout",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/e873cde69b52a09682426c7db4235837caf04bed-499x750.png",
+    "genre": "edebi",
+    "tags": [
+      "desen",
+      "çerçeve",
+      "negatif alan"
+    ],
+    "observation": "Küçük tekrar figürleri pencere gibi açık orta alan bırakıyor. Başlık motiflerle yarışmıyor.",
+    "transfer": "Deseni kenarlarda yoğunlaştır ve metin için düz bir ada ayır.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "the-reason-for-flowers",
+    "title": "The Reason for Flowers",
+    "author": "Stephen Buchmann",
+    "designer": "Tal Goretsky",
+    "source": "https://bookcoverarchive.com/book/the-reason-for-flowers",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/3e70141d4f8154dda1cc9f70cbd2f91829941e49-655x992.jpg",
+    "genre": "kurgu-dışı",
+    "tags": [
+      "tek simge",
+      "karanlık",
+      "tipografik"
+    ],
+    "observation": "Sıcak çiçek ayrıntısı ve eğik serif siyah boşlukta ayrı odaklar kuruyor.",
+    "transfer": "Tek canlı renk vurgusunu geniş koyu alanla destekle.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "mr-penumbras-24-hour-bookstore-a-novel",
+    "title": "Mr. Penumbra's 24-Hour Bookstore: A Novel",
+    "author": "Robin Sloan",
+    "designer": "Rodrigo Corral",
+    "publisher": "826DC",
+    "isbn": "1250037751",
+    "source": "https://bookcoverarchive.com/book/mr-penumbras-24-hour-bookstore-a-novel",
+    "image": "https://qm7za5g9d18m7lqy.public.blob.vercel-storage.com/covers/8dd705ab1c0b859852fe23da520458ecad0d4af4-1400x2100.jpg",
+    "genre": "edebi",
+    "tags": [
+      "desen",
+      "el yazısı",
+      "ritim"
+    ],
+    "observation": "Neon raf çizgileri yer yer yön değiştiriyor. El yazısı metin ikinci bir ritim kuruyor.",
+    "transfer": "Konuya ait nesneyi geometrik desene indir ve yazı için sakin alan bırak.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "jane-austen-pride-and-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "designer": "Standard Ebooks",
+    "source": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+    "image": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/cover.jpg",
+    "genre": "edebi",
+    "tags": [
+      "tablo",
+      "çerçeve",
+      "kontrast"
+    ],
+    "observation": "Açık elbise ve şemsiye figürleri belirginleştiriyor. Metin koyu alt bantta.",
+    "transfer": "Anlatı için okunabilen bir jest seç. Alt bandı karışık görüntüden ayır.",
+    "rights": "standard_ebooks_cc0_us_pd_art"
+  },
+  {
+    "id": "mary-shelley-frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "designer": "Standard Ebooks",
+    "source": "https://standardebooks.org/ebooks/mary-shelley/frankenstein",
+    "image": "https://standardebooks.org/ebooks/mary-shelley/frankenstein/downloads/cover.jpg",
+    "genre": "korku",
+    "tags": [
+      "tablo",
+      "portre",
+      "tek simge"
+    ],
+    "observation": "Yüzü oluşturan kıvrımlar yaratılmış beden fikrini ortaya atıyor. Profil ve silindir ayrı kütleler.",
+    "transfer": "Tek anatomi müdahalesiyle konu ipucu ver, arka planı sade tut.",
+    "rights": "standard_ebooks_cc0_us_pd_art"
+  },
+  {
+    "id": "herman-melville-moby-dick",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "designer": "Standard Ebooks",
+    "source": "https://standardebooks.org/ebooks/herman-melville/moby-dick",
+    "image": "https://standardebooks.org/ebooks/herman-melville/moby-dick/downloads/cover.jpg",
+    "genre": "edebi",
+    "tags": [
+      "tablo",
+      "manzara",
+      "ritim"
+    ],
+    "observation": "Diyagonal dalga biçimleri yön ve tehdit duygusu yaratıyor. Düz bant dizgiyi sabitliyor.",
+    "transfer": "Hareketi kompozisyon ekseninde yoğunlaştır ve metni sabit bir yüzeye koy.",
+    "rights": "standard_ebooks_cc0_us_pd_art"
+  },
+  {
+    "id": "virginia-woolf-mrs-dalloway",
+    "title": "Mrs. Dalloway",
+    "author": "Virginia Woolf",
+    "designer": "Standard Ebooks",
+    "source": "https://standardebooks.org/ebooks/virginia-woolf/mrs-dalloway",
+    "image": "https://standardebooks.org/ebooks/virginia-woolf/mrs-dalloway/downloads/cover.jpg",
+    "genre": "edebi",
+    "tags": [
+      "tablo",
+      "portre",
+      "negatif alan"
+    ],
+    "observation": "Yumuşak portre çevresindeki açık tonlar yüzü küçük boyutta ayırıyor.",
+    "transfer": "Düşük doygunlukta bile yüz ya da nesneyi açıklık farkıyla ayır.",
+    "rights": "standard_ebooks_cc0_us_pd_art"
+  },
+  {
+    "id": "kramp-can",
+    "title": "Kramp",
+    "author": "María José Ferrada",
+    "designer": "Utku Lomlu",
+    "publisher": "Can Yayınları",
+    "isbn": "9789750762789",
+    "language": "tr",
+    "source": "https://www.trendyol.com/can-yayinlari/kramp-p-797020541",
+    "image": "https://cdn.dsmcdn.com/ty1136/product/media/images/prod/SPM/PIM/20240110/16/b7c99cd4-3c25-3173-a3ba-d1bd25448aef/1_org_zoom.jpg",
+    "credit_source": "https://www.linkedin.com/posts/aiga_2024-aiga-50-books-50-covers-featured-winners-activity-7390017289062043649-Jkgb",
+    "genre": "edebi",
+    "tags": [
+      "tek simge",
+      "ritim",
+      "sürreal",
+      "tipografik"
+    ],
+    "observation": "Büyük siyah siluet, çocuk profili ile vidayı birleştiriyor. Küçük vidaların ritmi merkezdeki biçimi büyütüyor. Mavi başlık eğimli yerleşimine rağmen renk farkıyla ayrı okunuyor.",
+    "transfer": "Bir karakteri ve anlatıda tekrarlanan bir nesneyi tek siluette birleştir. Çevredeki tekrarları ana motife göre küçült.",
+    "rights": "reference_link"
+  },
+  {
+    "id": "kramp-dharma",
+    "title": "Kramp",
+    "author": "María José Ferrada",
+    "publisher": "Dharma Books",
+    "isbn": "9786079959067",
+    "language": "es",
+    "source": "https://librotea.com/americas/libros/kramp",
+    "image": "https://images.librotea.com/uploads/media/2022/11/01/kramp.jpeg",
+    "genre": "edebi",
+    "tags": [
+      "kolaj",
+      "desen",
+      "çerçeve",
+      "negatif alan"
+    ],
+    "observation": "Kesik kâğıdı andıran renkli aletler kenarlardan taşıyor. Ortada açık bir alan, siyah şablon harflerini çevredeki hareketten ayırıyor.",
+    "transfer": "Bir nesne ailesini kenarlarda farklı ölçeklerde kırp. Küçük yazı bloğunu açık bir alanda koru.",
+    "rights": "reference_link"
+  }
+]
