@@ -10,9 +10,10 @@
 <button data-view="work" aria-label="Çalışma Alanı" title="Çalışma Alanı">⌂</button>
 <button data-view="benchmark" aria-label="Benchmark" title="Benchmark">▤</button>
 <button data-view="market" aria-label="Çok Satanlar" title="Çok Satanlar">↗</button>
+<button data-view="team" aria-label="Ekip" title="Ekip"></button>
 <button class="settings-icon" data-view="settings" aria-label="Ayarlar" title="Ayarlar">⚙</button>
 </nav>
-<aside class="projects"><h1>Kapak Atölyesi</h1><button id="new">＋ Yeni çalışma</button><h2>Çalışma</h2><button id="project" data-view="work">Yeni kitap</button></aside>
+<aside class="projects"><h1>Kapak Atölyesi</h1><button id="new">＋ Yeni çalışma</button><h2 data-i="Çalışma">Çalışma</h2><button id="project" data-view="work">Yeni kitap</button><div id="project-history"></div></aside>
 <main id="work" class="workspace">
 <section class="chat">
 <header><h2 id="chat-title">Yeni kitap</h2></header>
@@ -26,11 +27,37 @@
 </section>
 <aside class="details"><h2>Proje ayrıntıları</h2><section id="attachments"></section><section id="decisions"></section><section id="agents"></section></aside>
 </main>
-<main id="benchmark" class="page" hidden><h2>Benchmark</h2><form id="filters"><label>Ara <input id="search" type="search" placeholder="Kitap, teknik veya tasarımcı"></label><label>Kategori <select id="genre"><option value="">Tümü</option></select></label></form><p id="count" role="status"></p><div id="catalog" class="catalog"></div></main>
-<main id="market" class="page" hidden><h2>Çok Satanlar</h2><p>Yakında</p></main>
-<main id="settings" class="page" hidden><h2>Ayarlar</h2>
-<form id="preferences"><label>Arayüz dili <select id="language"><option value="tr">Türkçe</option><option value="en">English</option></select></label><label>OpenAI API anahtarı <input id="api-key" type="password" autocomplete="off" placeholder="Oturum için ekle"></label><fieldset><legend>Stil tercihleri · en fazla 3</legend><div id="styles"></div></fieldset><button>Kaydet</button><p id="settings-status" role="status"></p></form>
-<section><h3>Yerel veri</h3><p>Sohbet bu tarayıcıda saklanır. Ek dosyalar açık oturumda tutulur.</p><button id="clear">Yerel çalışma verisini sil</button></section>
-<section><h3>Personalar</h3><div id="personas"></div></section>
-</main>
-</div></body></html>
+<main id="benchmark" class="page" hidden><h2>Benchmark</h2><form id="filters"><label><span data-i="Ara">Ara</span> <input id="search" type="search" placeholder="Kitap, teknik veya tasarımcı"></label></form><div id="benchmark-chips" class="benchmark-chips" role="group" aria-label="Benchmark filtreleri"></div><p id="count" class="sr-only" role="status"></p><div id="catalog" class="catalog"></div></main>
+<main id="market" class="page" hidden><h2 data-i="Çok Satanlar">Çok Satanlar</h2><p data-i="Yakında">Yakında</p></main>
+<main id="settings" class="page settings-page" hidden>
+<div class="settings-head"><h2 data-i="Ayarlar">Ayarlar</h2><label><span data-i="Dil">Dil</span> <select id="language"><option value="tr">Türkçe</option><option value="en">English</option></select></label></div>
+<form id="preferences">
+<div class="settings-scroll">
+<section class="settings-section"><h3 data-i="Stil tercihleri">Stil tercihleri</h3><div id="styles" class="tag-group"></div><small class="muted" data-i="En fazla üç tercih.">En fazla üç tercih.</small></section>
+<section class="settings-section"><h3 data-i="Model atamaları">Model atamaları</h3><label class="switch-row"><span data-i="Canlı ajanlar">Canlı ajanlar</span><input id="live-agents" type="checkbox" role="switch"></label><p class="muted" data-i="Canlı modda metin kesiti seçilen sağlayıcıya gönderilir.">Canlı modda metin kesiti seçilen sağlayıcıya gönderilir.</p><div id="model-settings"></div><label class="setting-row"><span data-i="Varsayılan görsel model">Varsayılan görsel model</span><select id="image-model"></select></label><label class="switch-row"><span data-i="İki sağlayıcıyla da görsel üret">İki sağlayıcıyla da görsel üret</span><input id="dual-images" type="checkbox" role="switch"></label></section>
+<section class="settings-section"><h3 data-i="Bağlantılar">Bağlantılar</h3><div id="connections"></div></section>
+<section class="settings-section"><h3 data-i="Veri ve paylaşım">Veri ve paylaşım</h3><label class="switch-row"><span data-i="GitHub ile asla iletişim kurma">GitHub ile asla iletişim kurma</span><input id="github-lock" type="checkbox" role="switch"></label><p id="github-info" class="muted"></p><div class="controls"><button id="export-evaluation" type="button" data-i="Değerlendirmeleri dışa aktar">Değerlendirmeleri dışa aktar</button><button id="clear" type="button" data-i="Yerel çalışma verisini sil">Yerel çalışma verisini sil</button></div></section>
+</div>
+<div class="save-dock"><small id="settings-status" role="status"></small><button id="save-settings" disabled data-i="Kaydet">Kaydet</button></div>
+</form></main>
+<main id="team" class="page team-page" hidden><h2 data-i="Ekip">Ekip</h2><div id="personas" class="team-grid"></div>
+<section class="settings-section"><h3 data-i="Çalışma istatistikleri">Çalışma istatistikleri</h3><div id="team-stats"></div></section></main>
+<dialog id="persona-dialog" aria-labelledby="persona-title"></dialog>
+<dialog id="designer-dialog" aria-labelledby="designer-title"><form id="new-designer" class="modal-frame">
+<header class="modal-header"><h2 id="designer-title" data-i="Tasarımcı oluştur">Tasarımcı oluştur</h2><button id="designer-close" class="modal-close" type="button">×</button></header><div class="modal-body">
+<label><span data-i="İsim">İsim</span><input required maxlength="60" name="name"></label>
+<label><span data-i="Uzmanlık">Uzmanlık</span><select name="role"></select></label>
+<fieldset><legend data-i="Renk">Renk</legend><div id="designer-colors"></div></fieldset>
+<label><span data-i="Persona">Persona</span><textarea required maxlength="400" name="bio" rows="4"></textarea></label>
+<div class="designer-meta"><small id="designer-count"></small><button id="designer-generate" type="button" data-i="Açıklamayı geliştir">Açıklamayı geliştir</button></div>
+</div><footer class="modal-footer"><button class="primary" data-i="Kaydet">Kaydet</button></footer>
+</form></dialog>
+<dialog id="key-dialog" aria-labelledby="key-heading"><form id="key-form" class="modal-frame">
+<header class="modal-header"><h2 id="key-heading"></h2><button id="key-close" class="modal-close" type="button">×</button></header>
+<div class="modal-body"><input id="connection-key" type="password" autocomplete="off" required aria-label="API key"></div>
+<footer class="modal-footer"><button class="primary" data-i="Ekle">Ekle</button></footer></form></dialog>
+<dialog id="export-dialog" aria-labelledby="export-title"><form id="export-form" class="modal-frame">
+<header class="modal-header"><h2 id="export-title" data-i="Değerlendirmeleri dışa aktar">Değerlendirmeleri dışa aktar</h2><button id="export-close" class="modal-close" type="button">×</button></header>
+<div class="modal-body"><label><input type="radio" name="scope" value="text" checked> <span data-i="Yalnızca yorumlar ve analizler">Yalnızca yorumlar ve analizler</span></label><label><input type="radio" name="scope" value="images"> <span data-i="Görsellerle birlikte">Görsellerle birlikte</span></label><p id="export-note" class="muted"></p></div>
+<footer class="modal-footer"><button class="primary" data-i="İndir">İndir</button><button id="export-github" type="button" data-i="GitHub’a gönder">GitHub’a gönder</button></footer></form></dialog>
+<dialog id="decision-dialog" aria-labelledby="decision-title"></dialog><dialog id="cover-detail" aria-labelledby="cover-detail-title"></dialog><div id="toast" role="status" aria-live="polite"></div></div></body></html>

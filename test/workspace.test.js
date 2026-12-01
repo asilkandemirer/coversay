@@ -36,3 +36,91 @@ test('üretim her tasarımcı için yalnızca bir kez kullanılabilen onay ister
   assert.match(calls[0],/Kayıp ev/);
   assert.match(calls[1],/Martin Vale/);
 });
+
+test('psikolojik gerilim metinden alınır ve yaş grubu çelişkisi açık kalır', async () => {
+  const {applyBookContext}=await import('../public/workflow.js');
+  const state={decisions:{audience:{value:'Genç yetişkin',source:'author'},genre:{value:'Edebî kurgu',source:'assumed'}}};
+  const conflicts=applyBookContext(state,'Kitap yetişkinlere yönelik edebî bir psikolojik gerilim. Okur önce gülümsesin, sonra neye güldüğünü sorgulasın.');
+  assert.equal(state.decisions.genre.value,'Psikolojik gerilim');
+  assert.equal(state.decisions.tone.value,'Kara mizah ve tekinsizlik');
+  assert.equal(conflicts[0].current,'Genç yetişkin');
+  assert.deepEqual(shortlist([{genre:'crime-thriller'}],'Psikolojik gerilim'),[{genre:'crime-thriller'}]);
+});
+
+test('API hatası gerçek kodu taşır ve anahtarı gizler',async t=>{
+  const credential='sk-test-not-a-real-key';
+  const app=createApp({apiKey:credential,request:async()=>Response.json(
+    {error:{code:'billing_hard_limit_reached',message:'Billing hard limit reached. '+credential}},
+    {status:400,headers:{'x-request-id':'req_fixture'}})});
+  t.after(()=>app.close());
+  app.listen(0,'127.0.0.1');await once(app,'listening');
+  const response=await fetch('http://127.0.0.1:'+app.address().port+'/api/generate',{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({brief:'Sisli kıyı kasabası',direction:'symbol',genre:'edebi'}),
+  });
+  const result=await response.json();
+  assert.equal(result.upstreamStatus,400);
+  assert.equal(result.code,'billing_hard_limit_reached');
+  assert.match(result.error,/Billing hard limit reached/);
+  assert.ok(!result.error.includes(credential));
+});
+
+test('canlı akışta strateji yazılı kayıt, tasarımcı seçilmiş görsel, analist aday görseli alır',async t=>{
+  const calls=[];
+  const app=createApp({apiKey:'test',request:async(url,options)=>{
+    const body=JSON.parse(options.body);
+    calls.push({url,body});
+    if(url.endsWith('/images/generations'))return Response.json({data:[{b64_json:'cG5n'}]});
+    const handoff={summary:'Kısa özet',handoff:'Yeni karar',question:'',options:[],references:[],designers:[]};
+    return Response.json({output:[{content:[{type:'output_text',text:JSON.stringify(handoff)}]}]});
+  }});
+  t.after(()=>app.close());
+  app.listen(0,'127.0.0.1');await once(app,'listening');
+  const base='http://127.0.0.1:'+app.address().port;
+  const post=(path,data)=>fetch(base+'/api/workspace/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const ref=(await (await fetch(base+'/benchmark.json')).json())[0];
+  const decisions={audience:'Yetişkin',genre:'Edebî kurgu',tone:'Hüzün'};
+  const strategy=await post('agent',{id:'nadia',brief:'Bir ev kaybolur',decisions,previous:{mara:'Kayıp ev'},settings:{model:'gpt-5-mini',effort:'medium'}});
+  assert.equal(strategy.status,200);
+  assert.deepEqual(calls[0].body.reasoning,{effort:'medium'});
+  assert.equal(calls[0].body.input[0].content.length,1);
+  assert.ok(!calls[0].body.input[0].content[0].text.includes(ref.image));
+  const response=await post('approve',{title:'Ev',brief:'Bir ev kaybolur',decisions,designers:['nell','kit','june'],preferences:[],live:true,referenceIds:[ref.id],direction:'Iris teslimi'});
+  const {approval}=await response.json();
+  assert.equal((await post('review',{approval})).status,403);
+  for(const id of ['nell','kit','june'])assert.equal((await post('render',{approval,id})).status,200);
+  assert.match(calls[1].body.input[0].content[1].image_url,/^https:\/\//);
+  if(ref.image.startsWith('/benchmark-cover/'))assert.equal((await fetch(base+ref.image)).headers.get('content-type'),'image/jpeg');
+  assert.match(calls[2].body.prompt,/Yeni karar/);
+  assert.equal((await post('review',{approval})).status,200);
+  assert.equal(calls.at(-1).body.input[0].content.filter(x=>x.type==='input_image').length,3);
+  assert.equal((await post('review',{approval})).status,403);
+});
+
+test('Claude planı ve tasarımcı başına Nano Banana ile GPT Image yönlendirmesi',async t=>{
+  const calls=[];
+  const app=createApp({apiKey:'fixture-openai',googleKey:'fixture-google',anthropicKey:'fixture-claude',request:async(url,options)=>{
+    calls.push({url,options});
+    if(url.includes('anthropic'))return Response.json({content:[{type:'text',text:JSON.stringify({summary:'Plan',handoff:'Brief'})}]});
+    if(url.includes('googleapis'))return Response.json({candidates:[{content:{parts:[{inlineData:{data:'aW1n',mimeType:'image/jpeg'}}]}}]});
+    return Response.json({data:[{b64_json:'cG5n'}]});
+  }});
+  t.after(()=>app.close());
+  app.listen(0,'127.0.0.1');await once(app,'listening');
+  const base='http://127.0.0.1:'+app.address().port;
+  const post=(path,data)=>fetch(base+'/api/workspace/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const plan=await post('agent',{id:'mara',brief:'Bir ev kaybolur',settings:{model:'claude-sonnet-4-6',effort:'low'}});
+  assert.equal(plan.status,200);
+  assert.equal(JSON.parse(calls[0].options.body).output_config.effort,'low');
+  assert.equal(calls[0].options.headers['x-api-key'],'fixture-claude');
+  const decisions={audience:'Yetişkin',genre:'Edebî kurgu',tone:'Hüzün'};
+  const approved=await post('approve',{title:'Ev',brief:'Bir ev kaybolur',decisions,designers:['nell','kit','june'],preferences:[],dual:true,imageModels:{nell:'gemini-nano-banana-2.1'}});
+  const {approval}=await approved.json();
+  const result=await (await post('render',{approval,id:'nell'})).json();
+  assert.deepEqual(result.variants.map(v=>v.model),['gemini-nano-banana-2.1','gpt-image-2.6-flare']);
+  assert.equal(result.variants[0].mime,'image/jpeg');
+  assert.equal(calls.find(c=>c.url.includes('googleapis')).options.headers['x-goog-api-key'],'fixture-google');
+  const locked=await post('export',{githubAllowed:false,summary:'Değerlendirme'});
+  assert.equal(locked.status,403);
+  assert.ok(calls.every(c=>!c.url.includes('github')));
+});

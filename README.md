@@ -1,24 +1,27 @@
-# Kapak Atölyesi
+# CoverSay
 
-Kitap fikrinden veya metninden kapak mockup’ı üretmek için yerel bir çalışma alanı. Yazar Mara Ellis’le konuşur. Sağ kanatta kararların kaynağı, strateji kaynakları ve seçilen ekip görünür. Görsel üretim için açık yazar onayı gerekir.
+Kitap fikrinden veya kitap metninden kapak mockup’ları üreten yerel kapak atölyesi. macOS uygulaması ürün hedefidir. Bu sürüm, yerel tarayıcı arayüzü ve Mac başlatıcısıyla çalışır.
 
-## Çalıştırma
+## Temiz klondan çalıştırma
 
-Node.js 22 veya sonrası gerekir. Paket kurulumu gerekmez.
+Node.js 22 veya sonrası gerekir. Ek paket kurulumu gerekmez.
 
 ```bash
+git clone https://github.com/asilkandemirer/coversay.git
+cd coversay
 node --env-file-if-exists=.env server.js
 ```
 
-Varsayılan adres [Kapak Atölyesi](http://127.0.0.1:3000). `PORT` ortam değişkeniyle farklı bir port seçilebilir. Görsel üretimi için Ayarlar’da oturumluk bir OpenAI anahtarı girilebilir veya `.env.example` dosyası `.env` olarak kopyalanıp `OPENAI_API_KEY` doldurulabilir. Görsel modeli `OPENAI_IMAGE_MODEL` ile seçilir. Sunucu yalnızca yerel makineden bağlantı alır.
+[Çalışma alanı](http://127.0.0.1:3000/#work) varsayılan olarak bu bilgisayarda açılır. Mac’te `./CoverSay.command` sunucu hazır olduğunda tarayıcıyı 3012 portunda açar. Terminal açık kalmalıdır.
 
-## Yerel sürümün kapsamı
+Canlı akış için **Ayarlar → Bağlantılar** bölümünde kullanacağın sağlayıcıyı bağla, **Canlı ajanlar** seçeneğini aç ve kaydet. Anahtarlar açık oturumda tutulur. İstersen yerel `.env` dosyasında `.env.example` alanlarını kullanabilirsin.
 
-- Sohbet, TXT ve Markdown kitabı, görsel eklerin sınıflandırılması, seçenekli veya açık cevap ve atlama.
-- Kural tabanlı yönetici, stratejist ve art direction akışı. İlk sürümde okuma adımı metni yerelde açar, LLM ile edebî analiz yapmaz. Metin kesiti ve brief, onayla başlatılan görsel üretim isteğine girer. Görsel ekler bu sürümde önizleme ve sınıflandırma içindir.
-- Onay belirteci yalnızca onaylanan üç tasarımcı için kullanılabilir. Çıktılar açık oturumda görüntülenir ve PNG olarak indirilebilir.
-- Benchmark, yan klasördeki ABCD indeksinin görsel notu hazır kayıtlarını kullanır. Tek başına kurulumda [31 baskılık veri setine](data/covers.json) döner. Kaynak kapaklar kullanıcı isteğiyle gösterilir. Çok Satanlar yakında görünümüdür.
-- Personalar salt okunur. Dil tercihi, oturumluk API anahtarı ve çakışan stilleri engelleyen üç tercih Ayarlar’da bulunur. İngilizce dil seçeneği temel akış metinlerini değiştirir. Sohbet yerel tarayıcı verisinde tutulur.
-- Yedi kişilik oylama, analist özeti ve matbaa işlemleri sonraki aşamadadır.
+## Proje bağlamı
 
-`node --test` katalog, eşleştirme, sunucu onay sınırı ve görsel API bağlantısını örnek API yanıtıyla sınar.
+- [Proje kararları, canlı test bulguları ve yol haritası](docs/proje-durumu.md)
+- [Changelog](CHANGELOG.md)
+- [Araştırma notları](docs/arastirma.md)
+
+2.088 kaydın yazılı indeksi repoda bulunur. Kaynak kapak görselleri hak sahiplerine aittir ve repo bu görsel dosyalarını dağıtmaz. Tarayıcı, yerel arşiv bulunamazsa kaynak adreslerini kullanır. Kod MIT lisanslıdır.
+
+`node --test` ile katalog, üretim onayı, model yönlendirmesi ve hata akışı örnek sağlayıcı yanıtlarıyla sınanır.

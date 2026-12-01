@@ -1,0 +1,2880 @@
+[
+  {
+    "title": "Fitzgerald Series",
+    "author": "F. Scott Fitzgerald",
+    "source": "https://abcoverd.co.uk/archive?year=2014",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171253/Fitzgerald_SinemErkas.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171253/Fitzgerald_SinemErkas.gif",
+    "category": "series-design",
+    "award_year": 2014,
+    "award": "winner",
+    "designer": "Sinem Erkas",
+    "imprint": null,
+    "credits": {
+      "Designer": "Sinem Erkas"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1735,
+      "prominent_colors": [
+        "#474347",
+        "#433f42",
+        "#49464b"
+      ]
+    },
+    "id": "S001",
+    "file": "seriler/S001-fitzgerald-series.jpg",
+    "animation_file": "seriler/animasyonlar/S001.gif"
+  },
+  {
+    "title": "Bateman Series",
+    "author": "Colin Bateman",
+    "source": "https://abcoverd.co.uk/archive?year=2014",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171253/BatemanSeries_JamesEdgar.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171253/BatemanSeries_JamesEdgar.gif",
+    "category": "series-design",
+    "award_year": 2014,
+    "award": "shortlist",
+    "designer": "James Edgar",
+    "imprint": null,
+    "credits": {
+      "Designer": "James Edgar"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.2227,
+      "prominent_colors": [
+        "#011222",
+        "#eae6e3",
+        "#7a4c54"
+      ]
+    },
+    "id": "S002",
+    "file": "seriler/S002-bateman-series.jpg",
+    "animation_file": "seriler/animasyonlar/S002.gif"
+  },
+  {
+    "title": "Platonov Series",
+    "author": "Andrei Platonov",
+    "source": "https://abcoverd.co.uk/archive?year=2014",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171253/PlatonovSeries_MattBroughton.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171253/PlatonovSeries_MattBroughton.gif",
+    "category": "series-design",
+    "award_year": 2014,
+    "award": "shortlist",
+    "designer": "Matt Broughton",
+    "imprint": null,
+    "credits": {
+      "Designer": "Matt Broughton"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1136,
+      "prominent_colors": [
+        "#d4e0e0",
+        "#8d665a",
+        "#c4d8d6"
+      ]
+    },
+    "id": "S003",
+    "file": "seriler/S003-platonov-series.jpg",
+    "animation_file": "seriler/animasyonlar/S003.gif"
+  },
+  {
+    "title": "Revelations Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2014",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171252/Revelations_ClareTurner.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171252/Revelations_ClareTurner.gif",
+    "category": "series-design",
+    "award_year": 2014,
+    "award": "shortlist",
+    "designer": "Clare Turner",
+    "imprint": null,
+    "credits": {
+      "Designer": "Clare Turner"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.0952,
+      "prominent_colors": [
+        "#f3ebd6",
+        "#d8aa16",
+        "#d6c48a"
+      ]
+    },
+    "id": "S004",
+    "file": "seriler/S004-revelations-series.jpg",
+    "animation_file": "seriler/animasyonlar/S004.gif"
+  },
+  {
+    "title": "Street Art Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2014",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171252/StreetArt_JohnHamiltonRichardBravery.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171252/StreetArt_JohnHamiltonRichardBravery.gif",
+    "category": "series-design",
+    "award_year": 2014,
+    "award": "shortlist",
+    "designer": "John Hamilton & Richard Bravery",
+    "imprint": null,
+    "credits": {
+      "Designers": "John Hamilton & Richard Bravery"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.2479,
+      "prominent_colors": [
+        "#dfd09b",
+        "#b0512f",
+        "#f0e9d9"
+      ]
+    },
+    "id": "S005",
+    "file": "seriler/S005-street-art-series.jpg",
+    "animation_file": "seriler/animasyonlar/S005.gif"
+  },
+  {
+    "title": "ZOM-B Series",
+    "author": "Darren Shan",
+    "source": "https://abcoverd.co.uk/archive?year=2014",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171251/ZOM-B_NickStearn.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171251/ZOM-B_NickStearn.gif",
+    "category": "series-design",
+    "award_year": 2014,
+    "award": "shortlist",
+    "designer": "Nick Stearn",
+    "imprint": null,
+    "credits": {
+      "Designer": "Nick Stearn"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "collage"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0391,
+      "prominent_colors": [
+        "#1c1b1a",
+        "#6d3530",
+        "#6c6759"
+      ]
+    },
+    "id": "S006",
+    "file": "seriler/S006-zom-b-series.jpg",
+    "animation_file": "seriler/animasyonlar/S006.gif"
+  },
+  {
+    "title": "Ings Series",
+    "author": "Jeffery Alan Love",
+    "source": "https://abcoverd.co.uk/archive?year=2015",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171255/IngsSeries_NickMay.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171255/IngsSeries_NickMay.gif",
+    "category": "series-design",
+    "award_year": 2015,
+    "award": "winner",
+    "designer": "Nick May",
+    "imprint": null,
+    "credits": {
+      "Designer": "Nick May"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0585,
+      "prominent_colors": [
+        "#ffffff",
+        "#151711",
+        "#f6f8f8"
+      ]
+    },
+    "id": "S007",
+    "file": "seriler/S007-ings-series.jpg",
+    "animation_file": "seriler/animasyonlar/S007.gif"
+  },
+  {
+    "title": "Winterson Series",
+    "author": "Jeanette Winterson",
+    "source": "https://abcoverd.co.uk/archive?year=2015",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171254/WintersonSeries_JamesJones.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171254/WintersonSeries_JamesJones.gif",
+    "category": "series-design",
+    "award_year": 2015,
+    "award": "shortlist",
+    "designer": "James Jones",
+    "imprint": null,
+    "credits": {
+      "Designer": "James Jones"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "graphic",
+      "technique": "grafik/desen",
+      "medium_candidates": [
+        "graphic",
+        "illustration"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0073,
+      "prominent_colors": [
+        "#533342",
+        "#d4cdcb",
+        "#ffffff"
+      ]
+    },
+    "id": "S008",
+    "file": "seriler/S008-winterson-series.jpg",
+    "animation_file": "seriler/animasyonlar/S008.gif"
+  },
+  {
+    "title": "Nigella Series",
+    "author": "Nigella Lawson",
+    "source": "https://abcoverd.co.uk/archive?year=2015",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171254/NigellaSeries_CazHildebrandCamilleBlais.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171254/NigellaSeries_CazHildebrandCamilleBlais.gif",
+    "category": "series-design",
+    "award_year": 2015,
+    "award": "shortlist",
+    "designer": "Caz Hildebrand, Camille Blais & Here Design",
+    "imprint": null,
+    "credits": {
+      "Designers": "Caz Hildebrand, Camille Blais & Here Design"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "illustration"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0544,
+      "prominent_colors": [
+        "#3a3d4e",
+        "#4b4d5b",
+        "#525563"
+      ]
+    },
+    "id": "S009",
+    "file": "seriler/S009-nigella-series.jpg",
+    "animation_file": "seriler/animasyonlar/S009.gif"
+  },
+  {
+    "title": "Hitchcock Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2015",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171255/Hitchcock_JonGray.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171255/Hitchcock_JonGray.gif",
+    "category": "series-design",
+    "award_year": 2015,
+    "award": "shortlist",
+    "designer": "Jon Gray",
+    "imprint": null,
+    "credits": {
+      "Designer": "Jon Gray"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0195,
+      "prominent_colors": [
+        "#fffdf0",
+        "#7c7b76",
+        "#fffdee"
+      ]
+    },
+    "id": "S010",
+    "file": "seriler/S010-hitchcock-series.jpg",
+    "animation_file": "seriler/animasyonlar/S010.gif"
+  },
+  {
+    "title": "Bradbury Series",
+    "author": "Ray Bradbury",
+    "source": "https://abcoverd.co.uk/archive?year=2015",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171255/BradburySeries_MikeTopping.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171255/BradburySeries_MikeTopping.gif",
+    "category": "series-design",
+    "award_year": 2015,
+    "award": "shortlist",
+    "designer": "Mike Topping",
+    "imprint": null,
+    "credits": {
+      "Designer": "Mike Topping"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.0929,
+      "prominent_colors": [
+        "#181818",
+        "#353333",
+        "#2a2626"
+      ]
+    },
+    "id": "S011",
+    "file": "seriler/S011-bradbury-series.jpg",
+    "animation_file": "seriler/animasyonlar/S011.gif"
+  },
+  {
+    "title": "Enid Blyton Series",
+    "author": "Enid Blyton",
+    "source": "https://abcoverd.co.uk/archive?year=2015",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171256/EnidBlyton_BenjaminHughes.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171256/EnidBlyton_BenjaminHughes.gif",
+    "category": "series-design",
+    "award_year": 2015,
+    "award": "shortlist",
+    "designer": "Benjamin Hughes",
+    "imprint": null,
+    "credits": {
+      "Designer": "Benjamin Hughes"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.252,
+      "prominent_colors": [
+        "#fffeec",
+        "#a6523f",
+        "#b1af90"
+      ]
+    },
+    "id": "S012",
+    "file": "seriler/S012-enid-blyton-series.jpg",
+    "animation_file": "seriler/animasyonlar/S012.gif"
+  },
+  {
+    "title": "Arthur Ransome Series",
+    "author": "Arthur Ransome",
+    "source": "https://abcoverd.co.uk/archive?year=2016",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171258/ArthurRansomSeries_Pietari-Posti.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171258/ArthurRansomSeries_Pietari-Posti.gif",
+    "category": "series-design",
+    "award_year": 2016,
+    "award": "winner",
+    "designer": null,
+    "imprint": null,
+    "credits": {
+      "Illustrator": "Pietari Posti",
+      "Art Director": "James Jones"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0439,
+      "prominent_colors": [
+        "#5f9fad",
+        "#84c2cf",
+        "#2d3a3c"
+      ]
+    },
+    "id": "S013",
+    "file": "seriler/S013-arthur-ransome-series.jpg",
+    "animation_file": "seriler/animasyonlar/S013.gif"
+  },
+  {
+    "title": "Pushkin Vertigo",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2016",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171256/PushkinVertigo_JamieKeenan.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171256/PushkinVertigo_JamieKeenan.gif",
+    "category": "series-design",
+    "award_year": 2016,
+    "award": "shortlist",
+    "designer": "Jamie Keenan",
+    "imprint": null,
+    "credits": {
+      "Designer": "Jamie Keenan"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1678,
+      "prominent_colors": [
+        "#77d5c6",
+        "#842669",
+        "#f9edd6"
+      ]
+    },
+    "id": "S014",
+    "file": "seriler/S014-pushkin-vertigo.jpg",
+    "animation_file": "seriler/animasyonlar/S014.gif"
+  },
+  {
+    "title": "Puffin Classics",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2016",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171257/PuffinClassics_Various.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171257/PuffinClassics_Various.gif",
+    "category": "series-design",
+    "award_year": 2016,
+    "award": "shortlist",
+    "designer": "Various",
+    "imprint": null,
+    "credits": {
+      "Designer": "Various",
+      "Art Director": "Anna Morrison"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1541,
+      "prominent_colors": [
+        "#538288",
+        "#b6c2b7",
+        "#fefefe"
+      ]
+    },
+    "id": "S015",
+    "file": "seriler/S015-puffin-classics.jpg",
+    "animation_file": "seriler/animasyonlar/S015.gif"
+  },
+  {
+    "title": "Mitford Series",
+    "author": "Nancy Mitford",
+    "source": "https://abcoverd.co.uk/archive?year=2016",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171257/MitfordSeries_AlisonOToole.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171257/MitfordSeries_AlisonOToole.gif",
+    "category": "series-design",
+    "award_year": 2016,
+    "award": "shortlist",
+    "designer": "Alison O'Toole",
+    "imprint": null,
+    "credits": {
+      "Designer": "Alison O'Toole",
+      "Illustrator": "Lourdes Sanchez",
+      "Art Director": "John Hamilton"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "graphic",
+      "technique": "grafik/desen",
+      "medium_candidates": [
+        "graphic",
+        "illustration"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0019,
+      "prominent_colors": [
+        "#edddab",
+        "#444949",
+        "#ddcfa3"
+      ]
+    },
+    "id": "S016",
+    "file": "seriler/S016-mitford-series.jpg",
+    "animation_file": "seriler/animasyonlar/S016.gif"
+  },
+  {
+    "title": "Faber Members Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2016",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171258/FaberMembersSeries_DonnaPayne.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171258/FaberMembersSeries_DonnaPayne.gif",
+    "category": "series-design",
+    "award_year": 2016,
+    "award": "shortlist",
+    "designer": "Various",
+    "imprint": null,
+    "credits": {
+      "Designer": "Various",
+      "Art Director": "Donna Payne"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0533,
+      "prominent_colors": [
+        "#1f53a2",
+        "#a8a7a4",
+        "#4569a8"
+      ]
+    },
+    "id": "S017",
+    "file": "seriler/S017-faber-members-series.jpg",
+    "animation_file": "seriler/animasyonlar/S017.gif"
+  },
+  {
+    "title": "3D Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2016",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171259/3D_DavidFoldvariLaBocaKaiSunnyDAQ.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171259/3D_DavidFoldvariLaBocaKaiSunnyDAQ.gif",
+    "category": "series-design",
+    "award_year": 2016,
+    "award": "shortlist",
+    "designer": "David Foldvari, La Boca & Kai & Sunny",
+    "imprint": null,
+    "credits": {
+      "Designers": "David Foldvari, La Boca & Kai & Sunny",
+      "Art Director": "Suzanne Dean & Rosie Palmer"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0742,
+      "prominent_colors": [
+        "#100f10",
+        "#efe9eb",
+        "#cda2a6"
+      ]
+    },
+    "id": "S018",
+    "file": "seriler/S018-3d-series.jpg",
+    "animation_file": "seriler/animasyonlar/S018.gif"
+  },
+  {
+    "title": "Vintage Futures",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2017",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171300/VintageFutures_VintageDesignTeam.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171300/VintageFutures_VintageDesignTeam.gif",
+    "category": "series-design",
+    "award_year": 2017,
+    "award": "shortlist",
+    "designer": "Vintage Design Team",
+    "imprint": null,
+    "credits": {
+      "Designer": "Vintage Design Team"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "graphic",
+      "technique": "grafik/desen",
+      "medium_candidates": [
+        "graphic",
+        "type"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0036,
+      "prominent_colors": [
+        "#010101",
+        "#dd4c8a",
+        "#759bae"
+      ]
+    },
+    "id": "S019",
+    "file": "seriler/S019-vintage-futures.jpg",
+    "animation_file": "seriler/animasyonlar/S019.gif"
+  },
+  {
+    "title": "Penguin World Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2017",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171300/PenguinWorldSeries_RichardBraveryLaBoca.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171300/PenguinWorldSeries_RichardBraveryLaBoca.gif",
+    "category": "series-design",
+    "award_year": 2017,
+    "award": "shortlist",
+    "designer": "Richard Bravery & La Boca",
+    "imprint": null,
+    "credits": {
+      "Designers": "Richard Bravery & La Boca"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0079,
+      "prominent_colors": [
+        "#141916",
+        "#1d2624",
+        "#52534f"
+      ]
+    },
+    "id": "S020",
+    "file": "seriler/S020-penguin-world-series.jpg",
+    "animation_file": "seriler/animasyonlar/S020.gif"
+  },
+  {
+    "title": "Australia Trilogy",
+    "author": "J P Smythe",
+    "source": "https://abcoverd.co.uk/archive?year=2017",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171300/AustraliaTrilogy_12orchards.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171300/AustraliaTrilogy_12orchards.gif",
+    "category": "series-design",
+    "award_year": 2017,
+    "award": "shortlist",
+    "designer": "12 Orchards",
+    "imprint": null,
+    "credits": {
+      "Designer": "12 Orchards"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1328,
+      "prominent_colors": [
+        "#7b716d",
+        "#1b1413",
+        "#e71707"
+      ]
+    },
+    "id": "S021",
+    "file": "seriler/S021-australia-trilogy.jpg",
+    "animation_file": "seriler/animasyonlar/S021.gif"
+  },
+  {
+    "title": "Woolf Series",
+    "author": "Virginia Woolf",
+    "source": "https://abcoverd.co.uk/archive?year=2017",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171259/WoolfSeries_SuzaneeDean.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171259/WoolfSeries_SuzaneeDean.gif",
+    "category": "series-design",
+    "award_year": 2017,
+    "award": "winner",
+    "designer": "Suzanne Dean",
+    "imprint": null,
+    "credits": {
+      "Designer": "Suzanne Dean"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0606,
+      "prominent_colors": [
+        "#435e88",
+        "#171a23",
+        "#8e4126"
+      ]
+    },
+    "id": "S022",
+    "file": "seriler/S022-woolf-series.jpg",
+    "animation_file": "seriler/animasyonlar/S022.gif"
+  },
+  {
+    "title": "Dawkins Series",
+    "author": "Richard Dawkins",
+    "source": "https://abcoverd.co.uk/archive?year=2017",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171301/DawkinsSeries_MatthewYoung.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171301/DawkinsSeries_MatthewYoung.gif",
+    "category": "series-design",
+    "award_year": 2017,
+    "award": "shortlist",
+    "designer": "Matthew Young",
+    "imprint": null,
+    "credits": {
+      "Designer": "Matthew Young"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0752,
+      "prominent_colors": [
+        "#e7bc22",
+        "#a58626",
+        "#eccc5f"
+      ]
+    },
+    "id": "S023",
+    "file": "seriler/S023-dawkins-series.jpg",
+    "animation_file": "seriler/animasyonlar/S023.gif"
+  },
+  {
+    "title": "Faber Nature Poets",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2017",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171301/FaberNaturePoets_EleanorCrow.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/02/18171301/FaberNaturePoets_EleanorCrow.gif",
+    "category": "series-design",
+    "award_year": 2017,
+    "award": "shortlist",
+    "designer": "Eleanor Crow",
+    "imprint": null,
+    "credits": {
+      "Designer": "Eleanor Crow"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "type"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0883,
+      "prominent_colors": [
+        "#5c4129",
+        "#9e9266",
+        "#fdfcf7"
+      ]
+    },
+    "id": "S024",
+    "file": "seriler/S024-faber-nature-poets.jpg",
+    "animation_file": "seriler/animasyonlar/S024.gif"
+  },
+  {
+    "title": "Pan 70th Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2018",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171119/Pan70th_JustineAnweilerStuart-Wilson.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171119/Pan70th_JustineAnweilerStuart-Wilson.gif",
+    "category": "series-design",
+    "award_year": 2018,
+    "award": "winner",
+    "designer": "Justine Anweiler & Stuart Wilson",
+    "imprint": "Pan Macmillan",
+    "credits": {
+      "Designers": "Justine Anweiler & Stuart Wilson",
+      "Imprint": "Pan Macmillan"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "collage"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0545,
+      "prominent_colors": [
+        "#fbba00",
+        "#ac7007",
+        "#faba02"
+      ]
+    },
+    "id": "S025",
+    "file": "seriler/S025-pan-70th-series.jpg",
+    "animation_file": "seriler/animasyonlar/S025.gif"
+  },
+  {
+    "title": "Pushkin Japanese Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2018",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171119/PushkinJapanese_NathanBurton.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171119/PushkinJapanese_NathanBurton.gif",
+    "category": "series-design",
+    "award_year": 2018,
+    "award": "shortlist",
+    "designer": "Nathan Burton",
+    "imprint": "Pushkin Press",
+    "credits": {
+      "Designer": "Nathan Burton",
+      "Imprint": "Pushkin Press"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1387,
+      "prominent_colors": [
+        "#0099b8",
+        "#fefefe",
+        "#d3dfaf"
+      ]
+    },
+    "id": "S026",
+    "file": "seriler/S026-pushkin-japanese-series.jpg",
+    "animation_file": "seriler/animasyonlar/S026.gif"
+  },
+  {
+    "title": "Object Lessons Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2018",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171120/ObjectLessons_AliceMarwick.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171120/ObjectLessons_AliceMarwick.gif",
+    "category": "series-design",
+    "award_year": 2018,
+    "award": "shortlist",
+    "designer": "Alice Marwick",
+    "imprint": "Bloomsbury Academic",
+    "credits": {
+      "Designer": "Alice Marwick",
+      "Imprint": "Bloomsbury Academic"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0687,
+      "prominent_colors": [
+        "#17262d",
+        "#606c82",
+        "#18262d"
+      ]
+    },
+    "id": "S027",
+    "file": "seriler/S027-object-lessons-series.jpg",
+    "animation_file": "seriler/animasyonlar/S027.gif"
+  },
+  {
+    "title": "Barbican Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2018",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171118/Barbican_JamieKeenan.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171118/Barbican_JamieKeenan.gif",
+    "category": "series-design",
+    "award_year": 2018,
+    "award": "shortlist",
+    "designer": "Jamie Keenan",
+    "imprint": "Penguin",
+    "credits": {
+      "Designer": "Jamie Keenan",
+      "Imprint": "Penguin"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1533,
+      "prominent_colors": [
+        "#50494b",
+        "#564d4e",
+        "#6d6260"
+      ]
+    },
+    "id": "S028",
+    "file": "seriler/S028-barbican-series.jpg",
+    "animation_file": "seriler/animasyonlar/S028.gif"
+  },
+  {
+    "title": "Vintage Russian Classic Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2018",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171119/VintageRussianClassicSeries_SuzanneDean.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171119/VintageRussianClassicSeries_SuzanneDean.gif",
+    "category": "series-design",
+    "award_year": 2018,
+    "award": "shortlist",
+    "designer": "Suzanne Dean",
+    "imprint": null,
+    "credits": {
+      "Designer": "Suzanne Dean"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1234,
+      "prominent_colors": [
+        "#86151b",
+        "#22090a",
+        "#ab8b82"
+      ]
+    },
+    "id": "S029",
+    "file": "seriler/S029-vintage-russian-classic-series.jpg",
+    "animation_file": "seriler/animasyonlar/S029.gif"
+  },
+  {
+    "title": "Penguin Essentials Series",
+    "author": "Various Authors",
+    "source": "https://abcoverd.co.uk/archive?year=2018",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171121/PenguinEssentials_JohnHamiltonGillHeeleyChrisBenthamJessHartRichardBravery.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2018/03/18171121/PenguinEssentials_JohnHamiltonGillHeeleyChrisBenthamJessHartRichardBravery.gif",
+    "category": "series-design",
+    "award_year": 2018,
+    "award": "shortlist",
+    "designer": "John Hamilton, Gill Heeley, Chris Bentham, Jess Hart & Richard Bravery",
+    "imprint": "Penguin",
+    "credits": {
+      "Designers": "John Hamilton, Gill Heeley, Chris Bentham, Jess Hart & Richard Bravery",
+      "Illustrator": "Young Jerks, Drew Millward, Richard Bravery, Danielle Kroll, Chris Bentham, George Morton-Clark, Geoff McFetridge, Angie Lewin, Hell'O & Camilla Perkins",
+      "Imprint": "Penguin"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1206,
+      "prominent_colors": [
+        "#010101",
+        "#aba79d",
+        "#4e4c48"
+      ]
+    },
+    "id": "S030",
+    "file": "seriler/S030-penguin-essentials-series.jpg",
+    "animation_file": "seriler/animasyonlar/S030.gif"
+  },
+  {
+    "title": "Penguin Monarchs",
+    "author": "Various",
+    "source": "https://abcoverd.co.uk/archive?year=2019",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171001/Penguin-Monarchs-Matthew-Young.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171001/Penguin-Monarchs-Matthew-Young.gif",
+    "category": "series-design",
+    "award_year": 2019,
+    "award": "shortlist",
+    "designer": "Matthew Young",
+    "imprint": "Penguin",
+    "credits": {
+      "Designer": "Matthew Young",
+      "Art Director": "Jim Stoddart",
+      "Imprint": "Penguin"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0056,
+      "prominent_colors": [
+        "#832542",
+        "#7f2541",
+        "#79223e"
+      ]
+    },
+    "id": "S031",
+    "file": "seriler/S031-penguin-monarchs.jpg",
+    "animation_file": "seriler/animasyonlar/S031.gif"
+  },
+  {
+    "title": "Pelican",
+    "author": "Various",
+    "source": "https://abcoverd.co.uk/archive?year=2019",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171003/Pelican-Matthew-Young.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171003/Pelican-Matthew-Young.gif",
+    "category": "series-design",
+    "award_year": 2019,
+    "award": "shortlist",
+    "designer": "Matthew Young",
+    "imprint": "Pelican",
+    "credits": {
+      "Designer": "Matthew Young",
+      "Art Director": "Jim Stoddart",
+      "Imprint": "Pelican"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "photo",
+      "technique": "fotoğraf",
+      "medium_candidates": [
+        "photo"
+      ],
+      "needs_review": false,
+      "score_margin": 0.0919,
+      "prominent_colors": [
+        "#44ccb4",
+        "#f2ecdd",
+        "#47cfb7"
+      ]
+    },
+    "id": "S032",
+    "file": "seriler/S032-pelican.jpg",
+    "animation_file": "seriler/animasyonlar/S032.gif"
+  },
+  {
+    "title": "Miriam Toews",
+    "author": "Miriam Toews",
+    "source": "https://abcoverd.co.uk/archive?year=2019",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171003/Miriam-Toews-Jonathan-Pelham.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171003/Miriam-Toews-Jonathan-Pelham.gif",
+    "category": "series-design",
+    "award_year": 2019,
+    "award": "winner",
+    "designer": "Jonathan Pelham",
+    "imprint": "Faber & Faber",
+    "credits": {
+      "Designer": "Jonathan Pelham",
+      "Illustrator": "Jonathan Pelham",
+      "Art Director": "Donna Payne",
+      "Imprint": "Faber & Faber"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.2267,
+      "prominent_colors": [
+        "#384342",
+        "#3c4141",
+        "#b05241"
+      ]
+    },
+    "id": "S033",
+    "file": "seriler/S033-miriam-toews.jpg",
+    "animation_file": "seriler/animasyonlar/S033.gif"
+  },
+  {
+    "title": "Penguin European Writers",
+    "author": "Various",
+    "source": "https://abcoverd.co.uk/archive?year=2019",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171002/Penguin-European-Writers-Chris-Bentham.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171002/Penguin-European-Writers-Chris-Bentham.gif",
+    "category": "series-design",
+    "award_year": 2019,
+    "award": "shortlist",
+    "designer": "Chris Bentham",
+    "imprint": "Penguin",
+    "credits": {
+      "Designer": "Chris Bentham",
+      "Art Director": "John Hamilton",
+      "Imprint": "Penguin"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0387,
+      "prominent_colors": [
+        "#fefef5",
+        "#814145",
+        "#878983"
+      ]
+    },
+    "id": "S034",
+    "file": "seriler/S034-penguin-european-writers.jpg",
+    "animation_file": "seriler/animasyonlar/S034.gif"
+  },
+  {
+    "title": "John O’Hara",
+    "author": "John O’Hara",
+    "source": "https://abcoverd.co.uk/archive?year=2019",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171004/John-OHara-Bill-Bragg.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171004/John-OHara-Bill-Bragg.gif",
+    "category": "series-design",
+    "award_year": 2019,
+    "award": "shortlist",
+    "designer": "Kris Potter",
+    "imprint": "Vintage",
+    "credits": {
+      "Designer": "Kris Potter",
+      "Illustrator": "Bill Bragg",
+      "Art Director": "Suzanne Dean",
+      "Imprint": "Vintage"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "graphic",
+      "technique": "grafik/desen",
+      "medium_candidates": [
+        "graphic",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0027,
+      "prominent_colors": [
+        "#0a404a",
+        "#06222d",
+        "#538b86"
+      ]
+    },
+    "id": "S035",
+    "file": "seriler/S035-john-o-hara.jpg",
+    "animation_file": "seriler/animasyonlar/S035.gif"
+  },
+  {
+    "title": "Platypus Press Shorts",
+    "author": "Various",
+    "source": "https://abcoverd.co.uk/archive?year=2019",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171000/Platypus-Press-Shorts-Peter-Barnfather.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2019/03/18171000/Platypus-Press-Shorts-Peter-Barnfather.gif",
+    "category": "series-design",
+    "award_year": 2019,
+    "award": "shortlist",
+    "designer": "Peter Barnfather",
+    "imprint": "Platypus",
+    "credits": {
+      "Designer": "Peter Barnfather",
+      "Illustrator": "Roman Muradov",
+      "Imprint": "Platypus"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "collage"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0423,
+      "prominent_colors": [
+        "#fffdf4",
+        "#c4c1b7",
+        "#fffdf3"
+      ]
+    },
+    "id": "S036",
+    "file": "seriler/S036-platypus-press-shorts.jpg",
+    "animation_file": "seriler/animasyonlar/S036.gif"
+  },
+  {
+    "title": "Kurt Vonnegut series",
+    "author": "Kurt Vonnegut",
+    "source": "https://abcoverd.co.uk/archive?year=2020",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/08104000/KURT_VONNEGUT.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/08104000/KURT_VONNEGUT.gif",
+    "category": "series-design",
+    "award_year": 2020,
+    "award": "shortlist",
+    "designer": "Matt Broughton",
+    "imprint": "Vintage",
+    "credits": {
+      "Designer": "Matt Broughton",
+      "Art Director": "Suzanne Dean",
+      "Imprint": "Vintage"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1058,
+      "prominent_colors": [
+        "#fcfcfc",
+        "#69bc3d",
+        "#eef2eb"
+      ]
+    },
+    "id": "S037",
+    "file": "seriler/S037-kurt-vonnegut-series.jpg",
+    "animation_file": "seriler/animasyonlar/S037.gif"
+  },
+  {
+    "title": "Open Marxism series",
+    "author": "Various",
+    "source": "https://abcoverd.co.uk/archive?year=2020",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170822/PLUTO_50TH.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170822/PLUTO_50TH.gif",
+    "category": "series-design",
+    "award_year": 2020,
+    "award": "shortlist",
+    "designer": "David Pearson",
+    "imprint": "Pluto Press",
+    "credits": {
+      "Designer": "David Pearson",
+      "Art Director": "Melanie Patrick",
+      "Imprint": "Pluto Press"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.094,
+      "prominent_colors": [
+        "#090a0f",
+        "#3b3c41",
+        "#06070c"
+      ]
+    },
+    "id": "S038",
+    "file": "seriler/S038-open-marxism-series.jpg",
+    "animation_file": "seriler/animasyonlar/S038.gif"
+  },
+  {
+    "title": "Martin Amis series",
+    "author": null,
+    "source": "https://abcoverd.co.uk/archive?year=2020",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170822/MARTIN_AMIS.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170822/MARTIN_AMIS.gif",
+    "category": "series-design",
+    "award_year": 2020,
+    "award": "shortlist",
+    "designer": "Matt Broughton",
+    "imprint": "Vintage",
+    "credits": {
+      "Designer": "Matt Broughton",
+      "Art Director": "Suzanne Dean",
+      "Imprint": "Vintage"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1831,
+      "prominent_colors": [
+        "#ffffff",
+        "#ba9953",
+        "#805f26"
+      ]
+    },
+    "id": "S039",
+    "file": "seriler/S039-martin-amis-series.jpg",
+    "animation_file": "seriler/animasyonlar/S039.gif"
+  },
+  {
+    "title": "Kafka series",
+    "author": "Franz Kafka",
+    "source": "https://abcoverd.co.uk/archive?year=2020",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170823/KAFKA.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170823/KAFKA.gif",
+    "category": "series-design",
+    "award_year": 2020,
+    "award": "shortlist",
+    "designer": "Suzanne Dean",
+    "imprint": null,
+    "credits": {
+      "Designer": "Suzanne Dean",
+      "Art Director": "Suzanne Dean"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1492,
+      "prominent_colors": [
+        "#fbf5dd",
+        "#010101",
+        "#6c2222"
+      ]
+    },
+    "id": "S040",
+    "file": "seriler/S040-kafka-series.jpg",
+    "animation_file": "seriler/animasyonlar/S040.gif"
+  },
+  {
+    "title": "Matchbook Classics",
+    "author": "Various",
+    "source": "https://abcoverd.co.uk/archive?year=2020",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170822/MATCH_BOOK.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170822/MATCH_BOOK.gif",
+    "category": "series-design",
+    "award_year": 2020,
+    "award": "shortlist",
+    "designer": "Jack Smyth",
+    "imprint": "4th Estate",
+    "credits": {
+      "Designer": "Jack Smyth",
+      "Art Director": "Julian Humphries",
+      "Imprint": "4th Estate"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0571,
+      "prominent_colors": [
+        "#fe513f",
+        "#7895b4",
+        "#fef6ef"
+      ]
+    },
+    "id": "S041",
+    "file": "seriler/S041-matchbook-classics.jpg",
+    "animation_file": "seriler/animasyonlar/S041.gif"
+  },
+  {
+    "title": "Faber Stories",
+    "author": null,
+    "source": "https://abcoverd.co.uk/archive?year=2020",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170823/FABER.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2020/03/18170823/FABER.gif",
+    "category": "series-design",
+    "award_year": 2020,
+    "award": "winner",
+    "designer": "Various",
+    "imprint": "Faber & Faber",
+    "credits": {
+      "Designer": "Various",
+      "Art Director": "Donna Payne",
+      "Imprint": "Faber & Faber"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0848,
+      "prominent_colors": [
+        "#ebebed",
+        "#ebebec",
+        "#c7c2c0"
+      ]
+    },
+    "id": "S042",
+    "file": "seriler/S042-faber-stories.jpg",
+    "animation_file": "seriler/animasyonlar/S042.gif"
+  },
+  {
+    "title": "Apollo Nature Paperbacks",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2021",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144620/ApolloNature_BenPrior.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144620/ApolloNature_BenPrior.gif",
+    "category": "series-design",
+    "award_year": 2021,
+    "award": "shortlist",
+    "designer": "Ben Prior & Jessie Price",
+    "imprint": "Head of Zeus",
+    "credits": {
+      "Designers": "Ben Prior & Jessie Price",
+      "Illustrator": "Ben Prior",
+      "Art Director": "Jessie Price",
+      "Imprint": "Head of Zeus"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1145,
+      "prominent_colors": [
+        "#35507e",
+        "#304772",
+        "#415679"
+      ]
+    },
+    "id": "S043",
+    "file": "seriler/S043-apollo-nature-paperbacks.jpg",
+    "animation_file": "seriler/animasyonlar/S043.gif"
+  },
+  {
+    "title": "Feminist Fairytales",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2021",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144623/FeministFairytales_AnnaMorrison.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144623/FeministFairytales_AnnaMorrison.gif",
+    "category": "series-design",
+    "award_year": 2021,
+    "award": "shortlist",
+    "designer": "Anna Morrison",
+    "imprint": "Vintage Classics",
+    "credits": {
+      "Designer": "Anna Morrison",
+      "Art Director": "Julia Connolly",
+      "Imprint": "Vintage Classics"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1707,
+      "prominent_colors": [
+        "#282666",
+        "#242364",
+        "#929382"
+      ]
+    },
+    "id": "S044",
+    "file": "seriler/S044-feminist-fairytales.jpg",
+    "animation_file": "seriler/animasyonlar/S044.gif"
+  },
+  {
+    "title": "Great Camus Series",
+    "author": "Albert Camus",
+    "source": "https://abcoverd.co.uk/archive?year=2021",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144625/GreatCamus_DavidPearson.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144625/GreatCamus_DavidPearson.gif",
+    "category": "series-design",
+    "award_year": 2021,
+    "award": "shortlist",
+    "designer": "David Pearson",
+    "imprint": "Allen Lane",
+    "credits": {
+      "Designer": "David Pearson",
+      "Art Director": "Jim Stoddart",
+      "Imprint": "Allen Lane"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1087,
+      "prominent_colors": [
+        "#7ac6d1",
+        "#863623",
+        "#cde7ea"
+      ]
+    },
+    "id": "S045",
+    "file": "seriler/S045-great-camus-series.jpg",
+    "animation_file": "seriler/animasyonlar/S045.gif"
+  },
+  {
+    "title": "Great Ideas – Series Six",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2021",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144628/GreatIdeas_DavidPearson.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144628/GreatIdeas_DavidPearson.gif",
+    "category": "series-design",
+    "award_year": 2021,
+    "award": "shortlist",
+    "designer": "David Pearson",
+    "imprint": "Allen Lane",
+    "credits": {
+      "Designer": "David Pearson",
+      "Art Director": "Jim Stoddart",
+      "Imprint": "Allen Lane"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "collage"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0023,
+      "prominent_colors": [
+        "#f4f1ec",
+        "#f3f0eb",
+        "#b6bebc"
+      ]
+    },
+    "id": "S046",
+    "file": "seriler/S046-great-ideas-series-six.jpg",
+    "animation_file": "seriler/animasyonlar/S046.gif"
+  },
+  {
+    "title": "Maggie O’Farrell",
+    "author": "Maggie O'Farrell",
+    "source": "https://abcoverd.co.uk/archive?year=2021",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144630/MaggieOFarrell_JackSmyth.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144630/MaggieOFarrell_JackSmyth.gif",
+    "category": "series-design",
+    "award_year": 2021,
+    "award": "shortlist",
+    "designer": "Jack Smyth",
+    "imprint": "Tinder Press",
+    "credits": {
+      "Designer": "Jack Smyth",
+      "Art Director": "Yeti Lambregts",
+      "Imprint": "Tinder Press"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1331,
+      "prominent_colors": [
+        "#253938",
+        "#d1ac9d",
+        "#844b52"
+      ]
+    },
+    "id": "S047",
+    "file": "seriler/S047-maggie-o-farrell.jpg",
+    "animation_file": "seriler/animasyonlar/S047.gif"
+  },
+  {
+    "title": "The Smiley Collection",
+    "author": "John Le Carré",
+    "source": "https://abcoverd.co.uk/archive?year=2021",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144633/TheSmileyCollection_DavidPearson.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2021/09/07144633/TheSmileyCollection_DavidPearson.gif",
+    "category": "series-design",
+    "award_year": 2021,
+    "award": "winner",
+    "designer": "David Pearson",
+    "imprint": "Penguin",
+    "credits": {
+      "Designer": "David Pearson",
+      "Art Director": "Jim Stoddart",
+      "Imprint": "Penguin"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.114,
+      "prominent_colors": [
+        "#262a27",
+        "#262523",
+        "#6d2a35"
+      ]
+    },
+    "id": "S048",
+    "file": "seriler/S048-the-smiley-collection.jpg",
+    "animation_file": "seriler/animasyonlar/S048.gif"
+  },
+  {
+    "title": "Green Ideas",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2022",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165445/GreenIdeas-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165445/GreenIdeas-loop.gif",
+    "category": "series-design",
+    "award_year": 2022,
+    "award": "shortlist",
+    "designer": "Tom Etherington",
+    "imprint": "Penguin Press",
+    "credits": {
+      "Designer": "Tom Etherington",
+      "Art Director": "Jim Stoddart",
+      "Imprint": "Penguin Press"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "photo",
+      "technique": "fotoğraf",
+      "medium_candidates": [
+        "photo",
+        "type"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0138,
+      "prominent_colors": [
+        "#ce6182",
+        "#c45a7a",
+        "#b65472"
+      ]
+    },
+    "id": "S049",
+    "file": "seriler/S049-green-ideas.jpg",
+    "animation_file": "seriler/animasyonlar/S049.gif"
+  },
+  {
+    "title": "Collins Modern Classics",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2022",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165447/collins-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165447/collins-loop.gif",
+    "category": "series-design",
+    "award_year": 2022,
+    "award": "shortlist",
+    "designer": "Jo Thomson",
+    "imprint": "4th Estate and William Collins",
+    "credits": {
+      "Designer": "Jo Thomson",
+      "Imprint": "4th Estate and William Collins"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1002,
+      "prominent_colors": [
+        "#9c3440",
+        "#e63a22",
+        "#343069"
+      ]
+    },
+    "id": "S050",
+    "file": "seriler/S050-collins-modern-classics.jpg",
+    "animation_file": "seriler/animasyonlar/S050.gif"
+  },
+  {
+    "title": "Head of Zeus Anniversary Anthologies",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2022",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165451/HOZ-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165451/HOZ-loop.gif",
+    "category": "series-design",
+    "award_year": 2022,
+    "award": "shortlist",
+    "designer": "Jessie Price & Nina Elstad",
+    "imprint": "Apollo Fiction",
+    "credits": {
+      "Designers": "Jessie Price & Nina Elstad",
+      "Illustrator": "Leah Jacobs-Gordon, Anna Morrison, Nina Elstad, Edward Bettison, Diana Ejaita, Leo Nickolls, Owen Gent, Tom Gauld, Coralie Bickford-Smith and Helen Crawford-White",
+      "Art Director": "Jessie Price",
+      "Imprint": "Apollo Fiction"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0337,
+      "prominent_colors": [
+        "#0a131d",
+        "#f09d2a",
+        "#617e99"
+      ]
+    },
+    "id": "S051",
+    "file": "seriler/S051-head-of-zeus-anniversary-anthologies.jpg",
+    "animation_file": "seriler/animasyonlar/S051.gif"
+  },
+  {
+    "title": "Kazuo Ishiguro Backlist",
+    "author": "Kazuo Ishiguro",
+    "source": "https://abcoverd.co.uk/archive?year=2022",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165452/ishiguro-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165452/ishiguro-loop.gif",
+    "category": "series-design",
+    "award_year": 2022,
+    "award": "shortlist",
+    "designer": "Pete Adlington",
+    "imprint": "Faber",
+    "credits": {
+      "Designer": "Pete Adlington",
+      "Imprint": "Faber"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.041,
+      "prominent_colors": [
+        "#464b8d",
+        "#757c9f",
+        "#434379"
+      ]
+    },
+    "id": "S052",
+    "file": "seriler/S052-kazuo-ishiguro-backlist.jpg",
+    "animation_file": "seriler/animasyonlar/S052.gif"
+  },
+  {
+    "title": "The Famished Road Trilogy",
+    "author": "Ben Okri",
+    "source": "https://abcoverd.co.uk/archive?year=2022",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165454/Ben-Orki_loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165454/Ben-Orki_loop.gif",
+    "category": "series-design",
+    "award_year": 2022,
+    "award": "shortlist",
+    "designer": "Kishan Rajani",
+    "imprint": "Vintage",
+    "credits": {
+      "Designer": "Kishan Rajani",
+      "Illustrator": "Kishan Rajani",
+      "Imprint": "Vintage"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.057,
+      "prominent_colors": [
+        "#feef02",
+        "#ffee00",
+        "#7a5b1b"
+      ]
+    },
+    "id": "S053",
+    "file": "seriler/S053-the-famished-road-trilogy.jpg",
+    "animation_file": "seriler/animasyonlar/S053.gif"
+  },
+  {
+    "title": "Vintage Heroines",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2022",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165450/Heroines-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2022/03/24165450/Heroines-loop.gif",
+    "category": "series-design",
+    "award_year": 2022,
+    "award": "winner",
+    "designer": "The Vintage Design Team",
+    "imprint": "Vintage",
+    "credits": {
+      "Designer": "The Vintage Design Team",
+      "Photographer": "Li Hui, Kourtney Roy, Cig Harvey, Carla van de Puttelaar , Anja Niemi, Kira Gyngazova, Sarah Fleming, Rachel Seidu and Nina Ahn",
+      "Art Director": "Suzanne Dean",
+      "Imprint": "Vintage"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "photo",
+      "technique": "fotoğraf",
+      "medium_candidates": [
+        "photo"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1958,
+      "prominent_colors": [
+        "#010101",
+        "#32302d",
+        "#171613"
+      ]
+    },
+    "id": "S054",
+    "file": "seriler/S054-vintage-heroines.jpg",
+    "animation_file": "seriler/animasyonlar/S054.gif"
+  },
+  {
+    "title": "Chaudhuri",
+    "author": "Amit Chaudhuri",
+    "source": "https://abcoverd.co.uk/archive?year=2023",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09155651/chaudhuri.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09155651/chaudhuri.gif",
+    "category": "series-design",
+    "award_year": 2023,
+    "award": "shortlist",
+    "designer": "Pete Adlington",
+    "imprint": "Faber",
+    "credits": {
+      "Designer": "Pete Adlington",
+      "Imprint": "Faber"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0262,
+      "prominent_colors": [
+        "#dd5056",
+        "#b58990",
+        "#d95056"
+      ]
+    },
+    "id": "S055",
+    "file": "seriler/S055-chaudhuri.jpg",
+    "animation_file": "seriler/animasyonlar/S055.gif"
+  },
+  {
+    "title": "Collins Modern Classics",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2023",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09164202/collins-modern.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09164202/collins-modern.gif",
+    "category": "series-design",
+    "award_year": 2023,
+    "award": "winner",
+    "designer": "Jo Thomson",
+    "imprint": "Collins Modern Classics",
+    "credits": {
+      "Designer": "Jo Thomson",
+      "Imprint": "Collins Modern Classics"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1434,
+      "prominent_colors": [
+        "#8cb1af",
+        "#fcc495",
+        "#7cafb2"
+      ]
+    },
+    "id": "S056",
+    "file": "seriler/S056-collins-modern-classics.jpg",
+    "animation_file": "seriler/animasyonlar/S056.gif"
+  },
+  {
+    "title": "Great Poets",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2023",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09161132/great-poets.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09161132/great-poets.gif",
+    "category": "series-design",
+    "award_year": 2023,
+    "award": "shortlist",
+    "designer": null,
+    "imprint": "Weidenfeld & Nicolson",
+    "credits": {
+      "Illustrator": "Steve Marking",
+      "Art Director": "Steve Marking",
+      "Imprint": "Weidenfeld & Nicolson"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "photo",
+      "technique": "fotoğraf",
+      "medium_candidates": [
+        "photo",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0006,
+      "prominent_colors": [
+        "#014c8f",
+        "#629aae",
+        "#586e6c"
+      ]
+    },
+    "id": "S057",
+    "file": "seriler/S057-great-poets.jpg",
+    "animation_file": "seriler/animasyonlar/S057.gif"
+  },
+  {
+    "title": "Miss Marple",
+    "author": "Agatha Christie",
+    "source": "https://abcoverd.co.uk/archive?year=2023",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09160616/agatha-copy.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09160616/agatha-copy.gif",
+    "category": "series-design",
+    "award_year": 2023,
+    "award": "shortlist",
+    "designer": "Holly Ovenden",
+    "imprint": "William Morrow",
+    "credits": {
+      "Designer": "Holly Ovenden",
+      "Illustrator": "Holly Ovenden",
+      "Imprint": "William Morrow"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1381,
+      "prominent_colors": [
+        "#020202",
+        "#4a6127",
+        "#bfb6e6"
+      ]
+    },
+    "id": "S058",
+    "file": "seriler/S058-miss-marple.jpg",
+    "animation_file": "seriler/animasyonlar/S058.gif"
+  },
+  {
+    "title": "Outspoken",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2023",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09162242/outspoken.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09162242/outspoken.gif",
+    "category": "series-design",
+    "award_year": 2023,
+    "award": "shortlist",
+    "designer": "Jamie Keenan",
+    "imprint": "Pluto Press",
+    "credits": {
+      "Designer": "Jamie Keenan",
+      "Art Director": "Melanie Patrick",
+      "Imprint": "Pluto Press"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0797,
+      "prominent_colors": [
+        "#fee600",
+        "#fdf7bc",
+        "#47362b"
+      ]
+    },
+    "id": "S059",
+    "file": "seriler/S059-outspoken.jpg",
+    "animation_file": "seriler/animasyonlar/S059.gif"
+  },
+  {
+    "title": "P. G. Wodehouse",
+    "author": "P G Wodehouse",
+    "source": "https://abcoverd.co.uk/archive?year=2023",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09163008/wodehouse.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2023/03/09163008/wodehouse.gif",
+    "category": "series-design",
+    "award_year": 2023,
+    "award": "shortlist",
+    "designer": "Nathan Burton",
+    "imprint": "Penguin Random House",
+    "credits": {
+      "Designer": "Nathan Burton",
+      "Art Director": "Emma Grey Gelder",
+      "Imprint": "Penguin Random House"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1809,
+      "prominent_colors": [
+        "#3fa537",
+        "#a0ba67",
+        "#34732e"
+      ]
+    },
+    "id": "S060",
+    "file": "seriler/S060-p-g-wodehouse.jpg",
+    "animation_file": "seriler/animasyonlar/S060.gif"
+  },
+  {
+    "title": "Penguin Crime",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2024",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01171017/penguin-crme.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01171017/penguin-crme.gif",
+    "category": "series-design",
+    "award_year": 2024,
+    "award": "shortlist",
+    "designer": "Matthew Young",
+    "imprint": "Penguin Press",
+    "credits": {
+      "Designer": "Matthew Young",
+      "Illustrator": "Matthew Young, Jan Wong, Mike McQuade",
+      "Art Director": "Jim Stoddart",
+      "Imprint": "Penguin Press"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1092,
+      "prominent_colors": [
+        "#5fa101",
+        "#61a302",
+        "#63a403"
+      ]
+    },
+    "id": "S061",
+    "file": "seriler/S061-penguin-crime.jpg",
+    "animation_file": "seriler/animasyonlar/S061.gif"
+  },
+  {
+    "title": "Japanese Novellas",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2024",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01170853/japan-novellas.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01170853/japan-novellas.gif",
+    "category": "series-design",
+    "award_year": 2024,
+    "award": "shortlist",
+    "designer": "Jack Smyth",
+    "imprint": "Pushkin Press",
+    "credits": {
+      "Designer": "Jack Smyth",
+      "Imprint": "Pushkin Press"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.128,
+      "prominent_colors": [
+        "#664618",
+        "#54d0d0",
+        "#110c06"
+      ]
+    },
+    "id": "S062",
+    "file": "seriler/S062-japanese-novellas.jpg",
+    "animation_file": "seriler/animasyonlar/S062.gif"
+  },
+  {
+    "title": "Iain M. Banks",
+    "author": "Iain M. Banks",
+    "source": "https://abcoverd.co.uk/archive?year=2024",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01171003/ianmbanks.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01171003/ianmbanks.gif",
+    "category": "series-design",
+    "award_year": 2024,
+    "award": "shortlist",
+    "designer": "Ben Prior & Nico Taylor",
+    "imprint": "Orbit",
+    "credits": {
+      "Designers": "Ben Prior & Nico Taylor",
+      "Imprint": "Orbit"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type",
+        "illustration"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0317,
+      "prominent_colors": [
+        "#070508",
+        "#271016",
+        "#3f1718"
+      ]
+    },
+    "id": "S063",
+    "file": "seriler/S063-iain-m-banks.jpg",
+    "animation_file": "seriler/animasyonlar/S063.gif"
+  },
+  {
+    "title": "Calvino",
+    "author": "Italo Calvino",
+    "source": "https://abcoverd.co.uk/archive?year=2024",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01170919/calvino.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01170919/calvino.gif",
+    "category": "series-design",
+    "award_year": 2024,
+    "award": "winner",
+    "designer": "Jack Smyth",
+    "imprint": "Mondadori",
+    "credits": {
+      "Designer": "Jack Smyth",
+      "Imprint": "Mondadori"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.102,
+      "prominent_colors": [
+        "#ef7b28",
+        "#ee7d2b",
+        "#f5ecdc"
+      ]
+    },
+    "id": "S064",
+    "file": "seriler/S064-calvino.jpg",
+    "animation_file": "seriler/animasyonlar/S064.gif"
+  },
+  {
+    "title": "American Gothic",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2024",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01171044/american-gothic.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01171044/american-gothic.gif",
+    "category": "series-design",
+    "award_year": 2024,
+    "award": "shortlist",
+    "designer": null,
+    "imprint": "Vintage Classics",
+    "credits": {
+      "Art Director": "Suzanne Dean",
+      "Imprint": "Vintage Classics"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0628,
+      "prominent_colors": [
+        "#010006",
+        "#3c1a1d",
+        "#030006"
+      ]
+    },
+    "id": "S065",
+    "file": "seriler/S065-american-gothic.jpg",
+    "animation_file": "seriler/animasyonlar/S065.gif"
+  },
+  {
+    "title": "Adam Mars-Jones",
+    "author": "Adam Mars-jones",
+    "source": "https://abcoverd.co.uk/archive?year=2024",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01171107/Cedilla.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2024/03/01171107/Cedilla.gif",
+    "category": "series-design",
+    "award_year": 2024,
+    "award": "winner",
+    "designer": "Jonathan Pelham",
+    "imprint": "Faber",
+    "credits": {
+      "Designer": "Jonathan Pelham",
+      "Art Director": "Pete Adlington",
+      "Imprint": "Faber"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "type",
+      "technique": "tipografi",
+      "medium_candidates": [
+        "type"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1841,
+      "prominent_colors": [
+        "#41ab60",
+        "#f28487",
+        "#45422a"
+      ]
+    },
+    "id": "S066",
+    "file": "seriler/S066-adam-mars-jones.jpg",
+    "animation_file": "seriler/animasyonlar/S066.gif"
+  },
+  {
+    "title": "Sarah Waters",
+    "author": "Sarah Waters",
+    "source": "https://abcoverd.co.uk/archive?year=2025",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194436/sarah-waters.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194436/sarah-waters.gif",
+    "category": "series-design",
+    "award_year": 2025,
+    "award": "shortlist",
+    "designer": "Nico Taylor",
+    "imprint": "Little Brown",
+    "credits": {
+      "Designer": "Nico Taylor",
+      "Illustrator": "Jesse Mockrin",
+      "Imprint": "Little Brown"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "photo",
+      "technique": "fotoğraf",
+      "medium_candidates": [
+        "photo",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.086,
+      "prominent_colors": [
+        "#688068",
+        "#364c5b",
+        "#2a323d"
+      ]
+    },
+    "id": "S067",
+    "file": "seriler/S067-sarah-waters.jpg",
+    "animation_file": "seriler/animasyonlar/S067.gif"
+  },
+  {
+    "title": "Pocket Perspectives",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2025",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194418/pp.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194418/pp.gif",
+    "category": "series-design",
+    "award_year": 2025,
+    "award": "shortlist",
+    "designer": "Matthew Young",
+    "imprint": "Thames & Hudson",
+    "credits": {
+      "Designer": "Matthew Young",
+      "Imprint": "Thames & Hudson"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "photo",
+      "technique": "fotoğraf",
+      "medium_candidates": [
+        "photo",
+        "type"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0835,
+      "prominent_colors": [
+        "#b78db1",
+        "#b88eb2",
+        "#b58baf"
+      ]
+    },
+    "id": "S068",
+    "file": "seriler/S068-pocket-perspectives.jpg",
+    "animation_file": "seriler/animasyonlar/S068.gif"
+  },
+  {
+    "title": "Penguin Weird Fiction",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2025",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194430/pwf.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194430/pwf.gif",
+    "category": "series-design",
+    "award_year": 2025,
+    "award": "shortlist",
+    "designer": "Chris Bentham",
+    "imprint": "Penguin",
+    "credits": {
+      "Designer": "Chris Bentham",
+      "Illustrator": "Kate Dehler",
+      "Imprint": "Penguin"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1768,
+      "prominent_colors": [
+        "#594a95",
+        "#f0813f",
+        "#a1d2bc"
+      ]
+    },
+    "id": "S069",
+    "file": "seriler/S069-penguin-weird-fiction.jpg",
+    "animation_file": "seriler/animasyonlar/S069.gif"
+  },
+  {
+    "title": "Éditions Zulma",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2025",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194447/zulma.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194447/zulma.gif",
+    "category": "series-design",
+    "award_year": 2025,
+    "award": "shortlist",
+    "designer": "David Pearson",
+    "imprint": "Éditions Zulma",
+    "credits": {
+      "Designer": "David Pearson",
+      "Art Director": "Laure Leroy, Evelyne Lagrange, Héloïse Bailly",
+      "Imprint": "Éditions Zulma"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "collage"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0375,
+      "prominent_colors": [
+        "#3c221b",
+        "#ab684b",
+        "#c2ad83"
+      ]
+    },
+    "id": "S070",
+    "file": "seriler/S070-ditions-zulma.jpg",
+    "animation_file": "seriler/animasyonlar/S070.gif"
+  },
+  {
+    "title": "Earl Lovelace",
+    "author": null,
+    "source": "https://abcoverd.co.uk/archive?year=2025",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194406/lovelace.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194406/lovelace.gif",
+    "category": "series-design",
+    "award_year": 2025,
+    "award": "winner",
+    "designer": "Kishan Rajani",
+    "imprint": "Faber",
+    "credits": {
+      "Designer": "Kishan Rajani",
+      "Art Director": "Pete Adlington",
+      "Imprint": "Faber"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "photo",
+      "technique": "fotoğraf",
+      "medium_candidates": [
+        "photo"
+      ],
+      "needs_review": false,
+      "score_margin": 0.1625,
+      "prominent_colors": [
+        "#12070e",
+        "#da1ba9",
+        "#f61286"
+      ]
+    },
+    "id": "S071",
+    "file": "seriler/S071-earl-lovelace.jpg",
+    "animation_file": "seriler/animasyonlar/S071.gif"
+  },
+  {
+    "title": "Banana Yoshimoto",
+    "author": "Banana Yoshimoto",
+    "source": "https://abcoverd.co.uk/archive?year=2025",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194355/banana.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2025/02/28194355/banana.gif",
+    "category": "series-design",
+    "award_year": 2025,
+    "award": "shortlist",
+    "designer": "Sophie Harris",
+    "imprint": "Faber",
+    "credits": {
+      "Designer": "Sophie Harris",
+      "Art Director": "Pete Adlington",
+      "Imprint": "Faber"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.167,
+      "prominent_colors": [
+        "#2e2c28",
+        "#615a53",
+        "#2c2b27"
+      ]
+    },
+    "id": "S072",
+    "file": "seriler/S072-banana-yoshimoto.jpg",
+    "animation_file": "seriler/animasyonlar/S072.gif"
+  },
+  {
+    "title": "Weird Girls Series",
+    "author": "various",
+    "source": "https://abcoverd.co.uk/archive?year=2026",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145519/series-weird-girls-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145519/series-weird-girls-loop.gif",
+    "category": "series-design",
+    "award_year": 2026,
+    "award": "shortlist",
+    "designer": "The Vintage Design Team",
+    "imprint": "Vintage Classics",
+    "credits": {
+      "Designer": "The Vintage Design Team",
+      "Art Director": "Suzanne Dean",
+      "Imprint": "Vintage Classics"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration"
+      ],
+      "needs_review": false,
+      "score_margin": 0.0914,
+      "prominent_colors": [
+        "#0f0e0d",
+        "#b21b32",
+        "#333d55"
+      ]
+    },
+    "id": "S073",
+    "file": "seriler/S073-weird-girls-series.jpg",
+    "animation_file": "seriler/animasyonlar/S073.gif"
+  },
+  {
+    "title": "Theseus series",
+    "author": "Theseus",
+    "source": "https://abcoverd.co.uk/archive?year=2026",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145527/series-theseus-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145527/series-theseus-loop.gif",
+    "category": "series-design",
+    "award_year": 2026,
+    "award": "shortlist",
+    "designer": "Sophie Ellis",
+    "imprint": "Virago",
+    "credits": {
+      "Designer": "Sophie Ellis",
+      "Illustrator": "Sophie Ellis",
+      "Imprint": "Virago"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage",
+        "graphic"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0846,
+      "prominent_colors": [
+        "#008165",
+        "#fcf3d9",
+        "#fa8c57"
+      ]
+    },
+    "id": "S074",
+    "file": "seriler/S074-theseus-series.jpg",
+    "animation_file": "seriler/animasyonlar/S074.gif"
+  },
+  {
+    "title": "Murakami Classics Series",
+    "author": "Haruki Murakami",
+    "source": "https://abcoverd.co.uk/archive?year=2026",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145523/series-murakami-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145523/series-murakami-loop.gif",
+    "category": "series-design",
+    "award_year": 2026,
+    "award": "shortlist",
+    "designer": "Suzanne Dean",
+    "imprint": "Vintage Classics",
+    "credits": {
+      "Designer": "Suzanne Dean",
+      "Illustrator": "Seb Agresti",
+      "Art Director": "Suzanne Dean",
+      "Imprint": "Vintage Classics"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage",
+        "illustration"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0033,
+      "prominent_colors": [
+        "#e1d521",
+        "#6a7635",
+        "#841127"
+      ]
+    },
+    "id": "S075",
+    "file": "seriler/S075-murakami-classics-series.jpg",
+    "animation_file": "seriler/animasyonlar/S075.gif"
+  },
+  {
+    "title": "Megan Giddings series",
+    "author": "Megan Giddings",
+    "source": "https://abcoverd.co.uk/archive?year=2026",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145507/series-loop-giddings.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145507/series-loop-giddings.gif",
+    "category": "series-design",
+    "award_year": 2026,
+    "award": "shortlist",
+    "designer": "Owen Gent",
+    "imprint": "Harper Collins US",
+    "credits": {
+      "Designer": "Owen Gent",
+      "Illustrator": "Owen Gent",
+      "Art Director": "Stephen Brayda",
+      "Imprint": "Harper Collins US"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "collage",
+      "technique": "kolaj",
+      "medium_candidates": [
+        "collage",
+        "type"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0066,
+      "prominent_colors": [
+        "#0c0b0d",
+        "#d7be9f",
+        "#5b4f47"
+      ]
+    },
+    "id": "S076",
+    "file": "seriler/S076-megan-giddings-series.jpg",
+    "animation_file": "seriler/animasyonlar/S076.gif"
+  },
+  {
+    "title": "Elif Shafak series",
+    "author": "Elif Shafak",
+    "source": "https://abcoverd.co.uk/archive?year=2026",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145513/series-loop-shafak-1954x3000.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145513/series-loop-shafak-1954x3000.gif",
+    "category": "series-design",
+    "award_year": 2026,
+    "award": "shortlist",
+    "designer": "Josie Staveley-Taylor",
+    "imprint": "Penguin Viking",
+    "credits": {
+      "Designer": "Josie Staveley-Taylor",
+      "Illustrator": "Josie Staveley-Taylor",
+      "Art Director": "Richard Bravery",
+      "Imprint": "Penguin Viking"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "type"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0128,
+      "prominent_colors": [
+        "#060458",
+        "#6e3748",
+        "#1f0a4e"
+      ]
+    },
+    "id": "S077",
+    "file": "seriler/S077-elif-shafak-series.jpg",
+    "animation_file": "seriler/animasyonlar/S077.gif"
+  },
+  {
+    "title": "Bolaño series",
+    "author": "Roberto Bolaño",
+    "source": "https://abcoverd.co.uk/archive?year=2026",
+    "image_source": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145531/series-bolano-loop.gif",
+    "archive_full_image": "https://s3.eu-west-2.amazonaws.com/abcoverd.co.uk/wp-content/uploads/2026/02/27145531/series-bolano-loop.gif",
+    "category": "series-design",
+    "award_year": 2026,
+    "award": "winner",
+    "designer": "Suzanne Dean",
+    "imprint": "Vintage Classics",
+    "credits": {
+      "Designer": "Suzanne Dean",
+      "Illustrator": "Diego Becas",
+      "Art Director": "Suzanne Dean",
+      "Imprint": "Vintage Classics"
+    },
+    "award_program": "Academy of British Cover Design",
+    "visual_analysis": {
+      "review_status": "machine_visual_screening",
+      "method": "Yerel CLIP ViT-B/32; arşivdeki editoryal etiketlerle kalibre edilmiş ön sınıflandırma",
+      "medium": "illustration",
+      "technique": "illüstrasyon",
+      "medium_candidates": [
+        "illustration",
+        "photo"
+      ],
+      "needs_review": true,
+      "score_margin": 0.0422,
+      "prominent_colors": [
+        "#025388",
+        "#b2c918",
+        "#9f2b65"
+      ]
+    },
+    "id": "S078",
+    "file": "seriler/S078-bola-o-series.jpg",
+    "animation_file": "seriler/animasyonlar/S078.gif"
+  }
+]
