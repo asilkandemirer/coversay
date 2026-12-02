@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "0.6.2",
+      "date": "2026-12-03",
+      "status": "local-testing",
+      "notes": {
+        "tr": [
+          "Çalışma listesi sabit yükseklikte sıkı satırlara geçti; uzun başlıkların tamamı üzerine gelince görülebilir.",
+          "Ayarlar Genel, Bağlantılar, Modeller ve Tasarım tercihleri olarak dört başlığa indi. Veri ve sürüm bilgileri Genel altında toplandı.",
+          "Dil seçimi doğrudan Türkçe/English düğmeleriyle yapılır. Ayrıntılar üç noktayla açılır; paylaşım ve sürüm geçmişi kısa önizleme gösterir."
+        ],
+        "en": [
+          "Chat history now uses compact fixed-height rows. Hover over a long title to see it in full.",
+          "Settings has four sections: General, Connections, Models and Design preferences. General includes data and version information.",
+          "Choose Turkish or English directly. Details use a quiet ellipsis; sharing and release history include a short preview."
+        ]
+      }
+    },
+    {
       "version": "0.6.1",
       "date": "2026-12-03",
       "status": "local-testing",

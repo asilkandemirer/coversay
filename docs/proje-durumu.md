@@ -1,5 +1,9 @@
 # CoverSay · Proje kararları ve devir notu
 
+## 0.6.2 · 2026-12-03 arayüz kararı
+
+Çalışma geçmişi ekranın kalan yüksekliğini satırlara paylaştırmaz; 36 px satırlar 2 px aralıkla üstte toplanır. Uzun başlıklarda ellipsis ve tam başlık için title bulunur. Ayarlar artık dört başlıktır: Genel, Bağlantılar, Modeller, Tasarım tercihleri. Genel; dil, veri/paylaşım, sürüm bilgisi ve önizlemeli değişiklik geçmişini içerir. Dil iki doğrudan düğmeyle seçilir. Details kontrolleri üç nokta kullanır; sistem üçgenleri gösterilmez. Değişiklik yoksa Kaydet alanı görünmez, yeri korunur. Bu karar altı başlıklı önceki ayar yapısının yerini alır.
+
 ## 0.6.1 · 2026-12-03 ek kararlar
 
 Filtrelerin alt satırı boşken de 42 px yer tutar; açılıp kapanma kitap ızgarasını hareket ettirmez. Grup seçimi açık kalır; her seçenek ikinci tıklamada kalkar. Başka grupların seçili etiketleri aynı yatay satırda tutulur. Tümü alanı sonuç sayısını gösterir; × aramayı ve bütün filtreleri sıfırlar. Satırlar hiçbir genişlikte alt alta sarılmaz. Kaynaklı [on kitaplık araştırma örneklemi](indeks-orneklemi.md) sonraki indeks çalışmasının başlangıcıdır; henüz indirme veya kataloğa ekleme yapılmadı.

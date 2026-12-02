@@ -868,11 +868,12 @@ function render() { $('work').classList.toggle('is-empty',!state.brief&&!state.m
 function renderProjects(){
   const list=$('project-history');
   if(!list)return;
-  list.replaceChildren(...projects.map((entry,i)=>button(entry.title||tr('Yeni kitap'),()=>{
+  $('project').title=state.title||tr('Yeni kitap');
+  list.replaceChildren(...projects.map((entry,i)=>{const row=button(entry.title||tr('Yeni kitap'),()=>{
     if(working||reading||runningAgent)return;
     const [picked]=projects.splice(i,1);
     stashCurrent();productionApproval='';revision++;state=picked;results=[];resultIndex=0;update();activate('work');void restoreResults(picked);
-  })));
+  });row.title=entry.title||tr('Yeni kitap');return row;}));
 }
 function stashCurrent(){
   if(state.brief||state.messages.length){identify(state);archive.enqueue(state);projects=[state,...projects.filter(project=>project.id!==state.id)];}
@@ -1241,7 +1242,7 @@ function renderUpdateState(){
   $('download-update').hidden=!updateInfo?.available||!updateInfo?.downloadURL;if(updateInfo?.downloadURL)$('download-update').href=updateInfo.downloadURL;
   const badge=$('github-status');badge.className='status-badge '+(updateInfo?.error?'error':locked||!updateInfo?.connected||updateInfo?.available?'warning':'success');
   badge.textContent=updateInfo?.error?tr('Bağlantı hatası'):locked?tr('GitHub kapalı'):updateInfo?.available?tr('Güncelleme var'):updateInfo?.connected?tr('Bağlı'):tr('Sorgulanmadı');
-  if(locked){$('update-status').textContent=tr('GitHub sorgusu için Veri ve paylaşım bölümündeki kilidi kapatıp kaydet. Sorgu yalnızca kod deposuna gider.');$('update-status').dataset.lockNote='true';}
+  if(locked){$('update-status').textContent=tr('GitHub sorgusu için Genel bölümündeki kilidi kapatıp kaydet. Sorgu yalnızca kod deposuna gider.');$('update-status').dataset.lockNote='true';}
   else if($('update-status').dataset.lockNote){$('update-status').textContent=tr('Hazır. Sorgulamak için GitHub düğmesini kullan; API anahtarı gerekmez.');delete $('update-status').dataset.lockNote;}
 }
 $('check-update').onclick=async()=>{
@@ -1390,8 +1391,15 @@ function renderModelControls(draft=modelDraft()){
   $('model-connection-note').textContent=available.length?tr('Doğrulanmış bağlantılarındaki modeller.'):
     tr('Doğrulanmış model yok; hazır kurallarla plan hazırlanır.');
 }
+function renderLanguageChoice(){
+  for(const control of document.querySelectorAll('[data-language]'))control.setAttribute('aria-pressed',String(control.dataset.language===$('language').value));
+}
+for(const control of document.querySelectorAll('[data-language]'))control.onclick=()=>{
+  if(control.dataset.language===$('language').value)return;
+  $('language').value=control.dataset.language;$('language').dispatchEvent(new Event('change',{bubbles:true}));
+};
 function renderSettings(){
-  $('language').value=prefs.language||'tr';draftLive=Boolean(prefs.live);
+  $('language').value=prefs.language||'tr';renderLanguageChoice();draftLive=Boolean(prefs.live);
   renderRatingStatus();$('github-lock').checked=prefs.githubLock!==false;
   draftStyles=[...(prefs.styles||[])];draftKeys={...keys};
   $('style-note').value=prefs.styleNote||'';$('style-lock').checked=Boolean(prefs.styleLocked);renderStyleLock();
@@ -1424,7 +1432,7 @@ $('key-form').onsubmit=async e=>{
 $('preferences').addEventListener('change',dirty);
 $('github-lock').onchange=()=>{if($('github-lock').checked){delete draftKeys.github;delete keys.github;delete verified.github;prefs.githubLock=true;localStorage.setItem(key+'-preferences',JSON.stringify(prefs));}connectionRows();renderUpdateState();};
 $('language').onchange=()=>{
-  prefs.language=$('language').value;localStorage.setItem(key+'-preferences',JSON.stringify(prefs));localize();renderTags();renderModelControls();renderStyleLock();connectionRows();renderUpdateState();renderRatingStatus();void loadReleases();voice?.refresh();render();renderCatalog();dirty();
+  renderLanguageChoice();prefs.language=$('language').value;localStorage.setItem(key+'-preferences',JSON.stringify(prefs));localize();renderTags();renderModelControls();renderStyleLock();connectionRows();renderUpdateState();renderRatingStatus();void loadReleases();voice?.refresh();render();renderCatalog();dirty();
 };
 $('preferences').onsubmit=e=>{
   e.preventDefault();
@@ -1638,6 +1646,7 @@ function feedbackCard(item){
 }
 function renderRatingStatus(){
   const root=$('rating-sync-status');if(!root)return;
+  $('sharing-preview').textContent=ratingQueue.length?tr('{count} değerlendirme gönderilmeyi bekliyor.',{count:ratingQueue.length}):tr('Değerlendirmeler bu cihazda saklanır.');
   root.replaceChildren(node('p',tr('{count} kapak değerlendirmesi bu tarayıcıda gönderilmeyi bekliyor.',{count:ratingQueue.length})),
     node('small',tr('Benchmark kapaklarına verdiğin kişisel puanlar yereldir. GitHub’a gönderilmez.'),'muted'));
   if(ratingReceipts.length){const latest=ratingReceipts[0];root.append(link(tr('Son yayımlanan puan paketi · ')+latest.count,latest.url));}
@@ -1756,13 +1765,13 @@ $('backup-archive').onclick=()=>download('/api/archive/export','coversay-archive
 window.addEventListener('pagehide',()=>{void archive.flush().catch(()=>{});});
 
 function selectSetting(section){
-  settingSection=section;
+  section=['data','releases'].includes(section)?'general':section;settingSection=section;
   for(const panel of document.querySelectorAll('[data-setting]'))panel.hidden=panel.dataset.setting!==section;
   for(const button of document.querySelectorAll('[data-setting-target]'))button.setAttribute('aria-current',String(button.dataset.settingTarget===section));
 }
 for(const button of document.querySelectorAll('[data-setting-target]'))button.onclick=()=>selectSetting(button.dataset.settingTarget);
 selectSetting(settingSection);
-async function loadReleases(){try{const response=await fetch('/api/releases');const data=await response.json();$('release-history').replaceChildren(...data.releases.map(release=>{
+async function loadReleases(){try{const response=await fetch('/api/releases');const data=await response.json();$('release-preview').textContent=data.releases[0]?.notes[prefs.language==='en'?'en':'tr']?.[0]||'';$('release-history').replaceChildren(...data.releases.map(release=>{
  const entry=node('article','','release-note');entry.append(node('h4','v'+release.version),node('time',new Date(release.date+'T12:00:00').toLocaleDateString(prefs.language==='en'?'en-GB':'tr-TR')));
  const list=node('ul');for(const text of release.notes[prefs.language==='en'?'en':'tr'])list.append(node('li',text));entry.append(list);return entry;
 }));}catch{$('release-history').textContent=tr('Sürüm notları yüklenemedi.');}}

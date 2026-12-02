@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.2 — 2026-12-03 (yerel Mac testi)
+
+- Çalışma listesinde satırları ekran yüksekliğine yayan grid kaldırıldı. Geçmiş 36 px satırlar ve 2 px aralıklarla üstten dizilir; uzun başlıklar kesilir, tam metin üzerine gelince görünür.
+- Ayarlar dört başlıkta birleştirildi: Genel, Bağlantılar, Modeller, Tasarım tercihleri. Veri/paylaşım ve sürüm bilgileri Genel altında; sürüm geçmişi ile paylaşım ayrıntıları kısa önizlemeden genişletilir.
+- Dil için sistem açılır menüsü yerine iki doğrudan seçim düğmesi. Diğer select kontrollerinde ince çizgili ok; ayrıntılarda dolu sistem üçgenleri yerine üç nokta. Değişiklik yokken kaydetme alanı görünmez.
+- Doğrulama: 48 otomatik test; Chrome’da satır yüksekliği/konumu, dört ayar başlığı, Türkçe–İngilizce geçişi/kaydı ve ayrıntı açma-kapama kontrol edildi.
+
 ## 0.6.1 — 2026-12-03 (yerel Mac testi)
 
 - Filtre seçenekleri için boşken de ayrılan sabit yükseklikte tek satır; açma, seçme, kaldırma ve kapatma kitap ızgarasını aşağı/yukarı kaydırmaz. Dar alanda yatay kaydırma vardır, etiketler ikinci satıra geçmez.

@@ -29,4 +29,4 @@ Veriler `~/Library/Application Support/CoverSay/archive.sqlite` içindedir. Gün
 
 Şimdiki paket yalnızca ad hoc kod imzalı yerel test paketidir. [Apple’ın dağıtım doğrulaması](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution) için Apple Developer üyeliği, Developer ID Application sertifikası, hardened runtime, notarizasyon ve staple adımları gerekir. Bunlar yokken paket notarize edilmiş veya bütün Mac’lerde uyarısız açılacak diye sunulmaz.
 
-GitHub release önce taslak tutulur. Yerel kabul tamamlandıktan sonra imza durumu açıkça belirtilerek yayın kararı verilir. Universal derleme Intel cihaz kabulünün yerine geçmez. İndirmeler yayınlandığında `Sürüm ve gelişmeler` bölümünün güncelleme sorgusu Mac release bağlantısını gösterir; uygulama paketi üzerinde git merge çalıştırmaz.
+GitHub release önce taslak tutulur. Yerel kabul tamamlandıktan sonra imza durumu açıkça belirtilerek yayın kararı verilir. Universal derleme Intel cihaz kabulünün yerine geçmez. İndirmeler yayınlandığında `Genel` altındaki sürüm alanının güncelleme sorgusu Mac release bağlantısını gösterir; uygulama paketi üzerinde git merge çalıştırmaz.

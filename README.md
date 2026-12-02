@@ -52,7 +52,7 @@ Kullanıcı tarafından bulunan yeni kayıtlar `~/Library/Application Support/Co
 
 Konuşmalar, tüm kapak turları ve yüklenen görseller `~/Library/Application Support/CoverSay/archive.sqlite` içinde yerelde tutulur. Sunucu her başarılı görseli tarayıcı yanıtından önce kaydeder. Yeni üretim önceki turları silmez. Sol menüdeki **Kapak arşivi** geçmiş görselleri, çalışma geçmişi ise konuşmaları açar.
 
-Eski tarayıcı kayıtları aynı adresteki uygulama ilk açıldığında eklenerek taşınır; kaynak localStorage ve IndexedDB kopyaları silinmez. Codex’te kalmış ama hiç kaydedilmemiş/önceden silinmiş veriler yeniden oluşturulamaz. Başka tarayıcı veya origin içindeki eski kayıtlar o ortamda uygulama açıldığında taşınır. **Veriler ve paylaşım → Tüm arşivi yedekle** konuşma ve görselleri içeren yerel bir JSON yedeği indirir. Arşivler, anahtarlar ve kişisel veriler GitHub’a veya uygulama paketine alınmaz.
+Eski tarayıcı kayıtları aynı adresteki uygulama ilk açıldığında eklenerek taşınır; kaynak localStorage ve IndexedDB kopyaları silinmez. Codex’te kalmış ama hiç kaydedilmemiş/önceden silinmiş veriler yeniden oluşturulamaz. Başka tarayıcı veya origin içindeki eski kayıtlar o ortamda uygulama açıldığında taşınır. **Ayarlar → Genel → Tüm arşivi yedekle** konuşma ve görselleri içeren yerel bir JSON yedeği indirir. Arşivler, anahtarlar ve kişisel veriler GitHub’a veya uygulama paketine alınmaz.
 
 **Bağlantılar → API anahtarını nasıl eklerim?** rehberi sağlayıcı seçimini, anahtar oluşturmayı, bağlantı testini ve model seçimini anlatır. API kullanımı sağlayıcının hesabında ücretlendirilir. Anahtarlar bu sürümde oturum belleğindedir; uygulama kapanınca yeniden eklenir.
 

@@ -627,6 +627,8 @@ const releaseCopy={
  'Üretilen kapaklar burada saklanacak.':'Your generated covers will be saved here.','İkinci bir modelle de üret':'Use a second image model too',
  'İlk API bağlantın':'Your first API connection','“{query}” için web’de ara':'Search the web for “{query}”',
  'Tüm filtreleri ve aramayı temizle':'Clear all filters and search','Filtre seçenekleri ve seçimler':'Filter options and selections',
+ 'Çalışmalar':'Chats','Son değişiklikler':'Latest changes','GitHub sorgusu için Genel bölümündeki kilidi kapatıp kaydet. Sorgu yalnızca kod deposuna gider.':'To check GitHub, turn off the lock in General and save. Only the code repository is queried.',
+ 'Paylaşım ayrıntıları':'Sharing details','{count} değerlendirme gönderilmeyi bekliyor.':'{count} evaluations are waiting to be sent.','Değerlendirmeler bu cihazda saklanır.':'Evaluations are stored on this device.',
  'Genel':'General','Modeller':'Models','Tasarım tercihleri':'Design preferences','Veriler ve paylaşım':'Data and sharing',
  'Sürüm ve gelişmeler':'Updates and release notes','Ayar bölümleri':'Settings sections','CoverSay’in seninle hangi dilde konuşacağını seç.':'Choose the language CoverSay uses with you.',
  'Gelişmeler':'What’s new','GitHub’daki sürümler':'Releases on GitHub','Bu Mac’e kaydedildi':'Saved on this Mac','Kaydediliyor…':'Saving…',
@@ -643,3 +645,5 @@ for(const [key,en] of Object.entries({'Diğer kararlar':'More decisions','{count
 for(const [key,en] of Object.entries({'Sohbeti aç':'Open conversation','Arşiv tarihi: {date}':'Archived: {date}','{count} model çıktısı tamamlanamadı':'{count} model outputs could not be completed'})){englishText[key]=en;dictionary[key]={tr:key,en};}dictionary['{count} model çıktısı tamamlanamadı'].enOne='{count} model output could not be completed';
 
 dictionary['Kapak Atölyesi'].tr='CoverSay';
+
+dictionary['{count} değerlendirme gönderilmeyi bekliyor.'].enOne='{count} evaluation is waiting to be sent.';
