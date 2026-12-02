@@ -1120,23 +1120,50 @@ function libraryBook(book,remote=false){
   const fallback=node('span',book.title,'cover-placeholder');open.append(fallback);
   card.append(open,node('h3',book.title),node('small',book.author||book.designer||'','book-author'));return card;
 }
-function closeLibraryFilter(){openFilter='';$('filter-options').hidden=true;for(const button of $('benchmark-chips').querySelectorAll('[aria-expanded]'))button.setAttribute('aria-expanded','false');}
-function renderCatalog(){
-  const query=$('search').value.trim(),groups=libraryGroups(catalog),labels={genre:tr('Tür'),media:tr('Teknik'),year:tr('Yıl'),collection:tr('Koleksiyon')};
-  const rows=filterLibrary(catalog,query,libraryFilters),group=$('benchmark-chips');
-  $('clear-search').hidden=!query;$('count').textContent=tr('{count} kitap',{count:rows.length});
-  group.replaceChildren(...Object.entries(groups).filter(([,options])=>options.length).map(([id,options])=>{
-    const selected=options.filter(([value])=>libraryFilters[id].has(value));
-    const label=labels[id]+(selected.length?' · '+(selected.length===1?tr(selected[0][1]):selected.length):'');
-    const badge=button('',event=>{event.stopPropagation();openFilter=openFilter===id?'':id;renderCatalog();},'filter-badge');badge.dataset.group=id;badge.setAttribute('aria-expanded',String(openFilter===id));badge.setAttribute('aria-pressed',String(Boolean(selected.length)));badge.append(node('span',label),icon('chevron'));return badge;
+function closeLibraryFilter(){
+  if(!openFilter)return;
+  openFilter='';renderLibraryFilters();
+}
+function clearLibraryFilters(){
+  Object.values(libraryFilters).forEach(set=>set.clear());openFilter='';libraryLimit=72;
+  $('search').value='';webSearchRevision++;webBooks=null;renderCatalog();
+}
+function renderLibraryFilters(){
+  const groups=libraryGroups(catalog),labels={genre:tr('Tür'),media:tr('Teknik'),year:tr('Yıl'),collection:tr('Koleksiyon')};
+  const group=$('benchmark-chips'),optionRow=$('filter-options'),scroll=optionRow.scrollLeft;
+  const active=Object.values(libraryFilters).some(set=>set.size)||Boolean($('search').value.trim())||Boolean(webBooks);
+  const all=button('',clearLibraryFilters,'filter-badge filter-all');all.dataset.group='all';
+  all.setAttribute('aria-label',active?tr('Tüm filtreleri ve aramayı temizle'):tr('Tümü'));
+  all.append(node('span',tr('Tümü')),node('span',$('count').textContent,'filter-result-count'));
+  if(active){const cross=node('span','×','filter-reset');cross.setAttribute('aria-hidden','true');all.append(cross);}
+  group.replaceChildren(all,...Object.entries(groups).filter(([,options])=>options.length).map(([id])=>{
+    const badge=button('',event=>{event.stopPropagation();openFilter=openFilter===id?'':id;renderLibraryFilters();optionRow.scrollLeft=0;},'filter-badge');
+    badge.dataset.group=id;badge.setAttribute('aria-expanded',String(openFilter===id));badge.setAttribute('aria-controls','filter-options');
+    badge.setAttribute('aria-pressed',String(Boolean(libraryFilters[id].size)));badge.append(node('span',labels[id]),icon('chevron'));return badge;
   }));
-  if(Object.values(libraryFilters).some(set=>set.size))group.append(button(tr('Temizle'),()=>{Object.values(libraryFilters).forEach(set=>set.clear());openFilter='';libraryLimit=72;renderCatalog();},'filter-clear'));
-  const optionRow=$('filter-options');optionRow.hidden=!openFilter;
-  if(openFilter){optionRow.setAttribute('aria-label',labels[openFilter]);optionRow.replaceChildren(...groups[openFilter].map(([value,label])=>{
-    const choice=button(tr(label),()=>{const set=libraryFilters[openFilter];set.has(value)?set.delete(value):set.add(value);openFilter='';libraryLimit=72;renderCatalog();},'filter-choice');choice.setAttribute('aria-pressed',String(libraryFilters[openFilter].has(value)));return choice;
-  }));}
+  optionRow.replaceChildren();optionRow.setAttribute('aria-label',tr('Filtre seçenekleri ve seçimler'));
+  // One reserved horizontal rail: previous selections stay available when groups change.
+  const appendChoice=(id,value,label,pinned=false)=>{
+    const selected=libraryFilters[id].has(value);
+    const choice=button('',event=>{
+      event.stopPropagation();const set=libraryFilters[id];set.has(value)?set.delete(value):set.add(value);libraryLimit=72;renderCatalog();
+      const replacement=[...optionRow.children].find(child=>child.dataset.group===id&&child.dataset.value===value);replacement?.focus({preventScroll:true});
+    },'filter-choice'+(pinned?' filter-pinned':''));
+    choice.dataset.group=id;choice.dataset.value=value;choice.setAttribute('aria-pressed',String(selected));
+    choice.setAttribute('aria-label',labels[id]+': '+tr(label));choice.append(node('span',tr(label)));
+    if(pinned){const cross=node('span','×');cross.setAttribute('aria-hidden','true');choice.append(cross);}
+    optionRow.append(choice);
+  };
+  for(const [id,options] of Object.entries(groups))if(id!==openFilter)for(const [value,label] of options)if(libraryFilters[id].has(value))appendChoice(id,value,label,true);
+  if(openFilter)for(const [value,label] of groups[openFilter])appendChoice(openFilter,value,label);
+  optionRow.scrollLeft=scroll;
+}
+function renderCatalog(){
+  const query=$('search').value.trim(),rows=filterLibrary(catalog,query,libraryFilters),group=$('benchmark-chips');
+  $('clear-search').hidden=!query;$('count').textContent=webBooks?tr('{count} web sonucu',{count:webBooks.length}):tr('{count} kitap',{count:rows.length});
+  renderLibraryFilters();
   const grid=$('catalog'),status=$('library-search-state');status.replaceChildren();
-  group.hidden=Boolean(webBooks);
+  group.hidden=false;
   if(webBooks){
     $('count').textContent=tr('{count} web sonucu',{count:webBooks.length});
     status.append(node('span',tr('Web sonuçları')));if(!webBooks.length)status.append(node('p',tr('Kitap bulunamadı. Özgün başlığı, yazar adını veya ISBN’ini deneyebilirsin.')));

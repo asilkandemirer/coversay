@@ -1,5 +1,11 @@
 # CoverSay · Proje kararları ve devir notu
 
+## 0.6.1 · 2026-12-03 ek kararlar
+
+Filtrelerin alt satırı boşken de 42 px yer tutar; açılıp kapanma kitap ızgarasını hareket ettirmez. Grup seçimi açık kalır; her seçenek ikinci tıklamada kalkar. Başka grupların seçili etiketleri aynı yatay satırda tutulur. Tümü alanı sonuç sayısını gösterir; × aramayı ve bütün filtreleri sıfırlar. Satırlar hiçbir genişlikte alt alta sarılmaz. Kaynaklı [on kitaplık araştırma örneklemi](indeks-orneklemi.md) sonraki indeks çalışmasının başlangıcıdır; henüz indirme veya kataloğa ekleme yapılmadı.
+
+Tarayıcı kurtarması için eski kayıtların olduğu tarayıcı profili ve tam origin (protokol, adres ve port) yeniden açılmalıdır. Eski portta uygulama kapalıysa bağlantı hatası, verinin silindiği anlamına gelmez. Kayıtları silmeden önce yerel yedek alınır; mevcut göç kodu o origin’deki bütün IndexedDB turlarını ortak SQLite arşivine ekler. Başka cihazdan aktarım için o cihazdaki tam arşiv JSON’u ve/veya orijinal görseller gerekir; konuşma metninden görsel dosyası geri üretilemez.
+
 ## 0.6.0 · 2026-12-03 devir özeti
 
 Öncelik arayüzün sadeleşmesi, ilk API kurulumu, kalıcı sohbet/görsel arşivi ve yerel Mac kabulüdür. Kütüphane araması tek alandır; Tür, Teknik, Yıl ve Koleksiyon seçenekleri yalnızca ilgili rozet açıldığında görünür, seçim/dışarı tıklama ile kapanır. Raf komşuları kütüphane başlığında ve her kartın altında yinelenmez. Ekip/model düzenleme ayrı panellerdedir; sohbette kısa özet ve son üretim onayı kalır. Ayarlar altı ayrı bölümdür.

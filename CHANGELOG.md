@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.1 — 2026-12-03 (yerel Mac testi)
+
+- Filtre seçenekleri için boşken de ayrılan sabit yükseklikte tek satır; açma, seçme, kaldırma ve kapatma kitap ızgarasını aşağı/yukarı kaydırmaz. Dar alanda yatay kaydırma vardır, etiketler ikinci satıra geçmez.
+- Seçimden sonra grup açık kalır; aynı seçeneğe tekrar basınca seçim kalkar. Önceki grupların seçimleri alt satırda çıkarılabilir etiketler olarak kalır. Tümü alanı sonuç adediyle birlikte görünür; × aramayı ve bütün filtreleri temizler.
+- İndeksleme öncesi araştırma için on farklı kitap, kaynakları ve araştırma sorularıyla belgelendi. Kitaplar indirilmedi ve analiz edilmiş katalog kaydı olarak eklenmedi.
+- Doğrulama: 48 otomatik test geçti. Chrome’da seçim/kaldırma, gruplar arası seçim, sıfırlama, tek satır ve sabit kitap başlangıç konumu kontrol edildi.
+
 ## 0.6.0 — 2026-12-03 (yerel Mac kabulü; dağıtım yayımlanmadı)
 
 - Kütüphane sadeleştirildi: tek arama alanı, seçince kapanan Tür/Teknik/Yıl/Koleksiyon filtreleri, anlaşılır Türkçe/İngilizce kategori adları ve düğmesiz kapak kartları. Raf komşuları kitap projesi içinde kalır.

@@ -626,6 +626,7 @@ const releaseCopy={
  '{provider} anahtar sayfasını aç':'Open the {provider} API key page','Önce bir görsel sağlayıcı bağla.':'Connect an image provider first.',
  'Üretilen kapaklar burada saklanacak.':'Your generated covers will be saved here.','İkinci bir modelle de üret':'Use a second image model too',
  'İlk API bağlantın':'Your first API connection','“{query}” için web’de ara':'Search the web for “{query}”',
+ 'Tüm filtreleri ve aramayı temizle':'Clear all filters and search','Filtre seçenekleri ve seçimler':'Filter options and selections',
  'Genel':'General','Modeller':'Models','Tasarım tercihleri':'Design preferences','Veriler ve paylaşım':'Data and sharing',
  'Sürüm ve gelişmeler':'Updates and release notes','Ayar bölümleri':'Settings sections','CoverSay’in seninle hangi dilde konuşacağını seç.':'Choose the language CoverSay uses with you.',
  'Gelişmeler':'What’s new','GitHub’daki sürümler':'Releases on GitHub','Bu Mac’e kaydedildi':'Saved on this Mac','Kaydediliyor…':'Saving…',

@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "0.6.1",
+      "date": "2026-12-03",
+      "status": "local-testing",
+      "notes": {
+        "tr": [
+          "Kütüphane filtreleri sabit yükseklikte, tek yatay satırda kalır. Seçimler tekrar tıklanarak kaldırılır; diğer grupların seçimleri görünür kalır.",
+          "Tümü alanı sonuç sayısını gösterir; × filtreleri ve aramayı sıfırlar.",
+          "İndeks genişletmesi için on farklı kitaplık, kaynaklı araştırma örneklemi hazırlandı."
+        ],
+        "en": [
+          "Library filter options use one fixed-height horizontal row. Click a selection again to remove it; selections from other groups remain available.",
+          "All shows the result count; × clears filters and search.",
+          "A sourced research sample of ten distinct books prepares the next index expansion."
+        ]
+      }
+    },
+    {
       "version": "0.6.0",
       "date": "2026-12-03",
       "status": "local-testing",
