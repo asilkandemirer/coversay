@@ -4,10 +4,24 @@ import {mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {once} from 'node:events';
+import {spawn} from 'node:child_process';
+import {DatabaseSync} from 'node:sqlite';
 import {createArchiveStore} from '../storage.js';
 import {createApp} from '../server.js';
 import {createLibraryStore} from '../library.js';
 import {filterLibrary,genreOf,libraryGroups} from '../public/library-view.js';
+
+test('arşiv açılışı başka süreçteki kısa yazma kilidini bekler',async t=>{
+ const directory=await mkdtemp(join(tmpdir(),'coversay-open-lock-')),file=join(directory,'archive.sqlite');
+ t.after(()=>rm(directory,{recursive:true,force:true}));
+ const blocker=new DatabaseSync(file);t.after(()=>blocker.close());blocker.exec('BEGIN EXCLUSIVE');
+ const child=spawn(process.execPath,['--input-type=module','-e',`import {createArchiveStore} from ${JSON.stringify(new URL('../storage.js',import.meta.url).href)};console.log('opening');const store=createArchiveStore(process.argv[1]);store.saveProject({id:'waited',title:'Book',brief:'Story',messages:[]});store.close();`,file]);
+ t.after(()=>{if(child.exitCode===null)child.kill();});let errors='';child.stderr.on('data',chunk=>{errors+=chunk;});
+ const finished=once(child,'exit');await once(child.stdout,'data');
+ await new Promise(resolve=>setTimeout(resolve,100));blocker.exec('COMMIT');
+ const [status]=await finished;assert.equal(status,0,errors);
+ const store=createArchiveStore(file);try{assert.equal(store.projects()[0].id,'waited');}finally{store.close();}
+});
 
 test('konuşmalar, birden fazla tur ve bütün görseller uygulama yeniden açıldığında korunur',async t=>{
  const directory=await mkdtemp(join(tmpdir(),'coversay-archive-'));t.after(()=>rm(directory,{recursive:true,force:true}));const file=join(directory,'archive.sqlite');

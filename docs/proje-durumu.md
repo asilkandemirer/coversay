@@ -2,7 +2,7 @@
 
 ## 0.6.2 · 2026-12-03 arayüz kararı
 
-Çalışma geçmişi ekranın kalan yüksekliğini satırlara paylaştırmaz; 36 px satırlar 2 px aralıkla üstte toplanır. Uzun başlıklarda ellipsis ve tam başlık için title bulunur. Ayarlar artık dört başlıktır: Genel, Bağlantılar, Modeller, Tasarım tercihleri. Genel; dil, veri/paylaşım, sürüm bilgisi ve önizlemeli değişiklik geçmişini içerir. Dil iki doğrudan düğmeyle seçilir. Details kontrolleri üç nokta kullanır; sistem üçgenleri gösterilmez. Değişiklik yoksa Kaydet alanı görünmez, yeri korunur. Bu karar altı başlıklı önceki ayar yapısının yerini alır.
+Çalışma geçmişi ekranın kalan yüksekliğini satırlara paylaştırmaz; 36 px satırlar 2 px aralıkla üstte toplanır. Uzun başlıklarda ellipsis ve tam başlık için title bulunur. Ayarlar artık dört başlıktır: Genel, Bağlantılar, Modeller, Tasarım tercihleri. Genel; dil, veri/paylaşım, sürüm bilgisi ve önizlemeli değişiklik geçmişini içerir. Dil iki doğrudan düğmeyle seçilir. Details kontrolleri üç nokta kullanır; sistem üçgenleri gösterilmez. Değişiklik yoksa Kaydet alanı görünmez, yeri korunur. Bu karar altı başlıklı önceki ayar yapısının yerini alır. Ortak SQLite açılışında busy timeout WAL geçişinden önce kurulur; eşzamanlı tarayıcı/Mac açılışında kısa yazma kilitleri beklenir. 49 otomatik test geçti.
 
 ## 0.6.1 · 2026-12-03 ek kararlar
 

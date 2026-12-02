@@ -10,7 +10,7 @@ export class ArchiveError extends Error{}
 export function createArchiveStore(file=join(dataDirectory(),'archive.sqlite')){
   if(file!==':memory:'){mkdirSync(dirname(file),{recursive:true,mode:0o700});}
   const db=new DatabaseSync(file);if(file!==':memory:')chmodSync(file,0o600);
-  db.exec(`PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON; PRAGMA busy_timeout=5000;
+  db.exec(`PRAGMA busy_timeout=5000; PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON;
     CREATE TABLE IF NOT EXISTS projects(id TEXT PRIMARY KEY,title TEXT NOT NULL,state TEXT NOT NULL,updated_at TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS rounds(id TEXT PRIMARY KEY,project_id TEXT,title TEXT NOT NULL DEFAULT '',created_at TEXT NOT NULL, FOREIGN KEY(project_id) REFERENCES projects(id) ON DELETE SET NULL);
     CREATE TABLE IF NOT EXISTS outputs(id TEXT PRIMARY KEY,round_id TEXT NOT NULL,designer TEXT NOT NULL,model TEXT NOT NULL,mime TEXT,image BLOB,details TEXT NOT NULL,created_at TEXT NOT NULL,FOREIGN KEY(round_id) REFERENCES rounds(id) ON DELETE CASCADE);
