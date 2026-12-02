@@ -1,3 +1,10 @@
 .env
 node_modules/
 .DS_Store
+
+dist/
+.build/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.dmg

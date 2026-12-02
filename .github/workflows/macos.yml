@@ -1,0 +1,22 @@
+name: Build local Mac package
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm test
+      - run: npm run build:mac
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CoverSay-local-test-macos
+          path: |
+            dist/*-universal.dmg
+            dist/*-universal.zip
+          compression-level: 0

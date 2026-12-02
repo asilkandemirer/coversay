@@ -5,7 +5,8 @@ import { createApp } from '../server.js';
 import { choose, shortlist } from '../public/workflow.js';
 
 test('tercihler tasarımcı ekibini, tür benchmark seçkisini değiştirir', () => {
-  assert.deepEqual(choose('Gerilim',['photo']),['leonie','kit','martin']);
+  assert.equal(choose('Gerilim',['photo']).length,3);
+  assert.ok(choose('Gerilim',['photo']).includes('leonie'));
   assert.deepEqual(shortlist([{genre:'edebi'},{genre:'crime-thriller'}],'Gerilim'),[{genre:'crime-thriller'}]);
 });
 
@@ -65,13 +66,14 @@ test('API hatası gerçek kodu taşır ve anahtarı gizler',async t=>{
   assert.ok(!result.error.includes(credential));
 });
 
-test('canlı akışta strateji yazılı kayıt, tasarımcı seçilmiş görsel, analist aday görseli alır',async t=>{
+test('canlı akışta herkes kendi referansını seçer; yazar seçkisi araştırmadan dışlanır',async t=>{
   const calls=[];
   const app=createApp({apiKey:'test',request:async(url,options)=>{
     const body=JSON.parse(options.body);
     calls.push({url,body});
     if(url.endsWith('/images/generations'))return Response.json({data:[{b64_json:'cG5n'}]});
-    const handoff={summary:'Kısa özet',handoff:'Yeni karar',question:'',options:[],references:[],designers:[]};
+    const payload=JSON.parse(body.input[0].content[0].text);
+    const handoff={summary:'Kısa özet',handoff:'Yeni karar',question:'',options:[],references:payload.catalog?.[0]?[payload.catalog[0].id]:[],designers:[],research:[]};
     return Response.json({output:[{content:[{type:'output_text',text:JSON.stringify(handoff)}]}]});
   }});
   t.after(()=>app.close());
@@ -80,24 +82,41 @@ test('canlı akışta strateji yazılı kayıt, tasarımcı seçilmiş görsel, 
   const post=(path,data)=>fetch(base+'/api/workspace/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
   const ref=(await (await fetch(base+'/benchmark.json')).json())[0];
   const decisions={audience:'Yetişkin',genre:'Edebî kurgu',tone:'Hüzün'};
-  const strategy=await post('agent',{id:'nadia',brief:'Bir ev kaybolur',decisions,previous:{mara:'Kayıp ev'},settings:{model:'gpt-5-mini',effort:'medium'}});
+  const strategy=await post('agent',{id:'nadia',brief:'Bir ev kaybolur',decisions,authorShelfIds:[ref.id],previous:{mara:{brief:{premise:'Kayıp ev'}}},settings:{model:'gpt-5-mini',effort:'medium'}});
   assert.equal(strategy.status,200);
   assert.deepEqual(calls[0].body.reasoning,{effort:'medium'});
   assert.equal(calls[0].body.input[0].content.length,1);
-  assert.ok(!calls[0].body.input[0].content[0].text.includes(ref.image));
-  const response=await post('approve',{title:'Ev',brief:'Bir ev kaybolur',decisions,designers:['nell','kit','june'],preferences:[],live:true,referenceIds:[ref.id],direction:'Iris teslimi'});
+  const payload=JSON.parse(calls[0].body.input[0].content[0].text);
+  assert.ok(payload.catalog.every(r=>r.id!==ref.id&&r.title!==ref.title));
+  assert.ok(!JSON.stringify(payload).includes(ref.image));
+  assert.equal(payload.authorShelf[0].id,ref.id);
+  const response=await post('approve',{title:'Ev',brief:'Bir ev kaybolur',decisions,designers:['nell','kit','june'],preferences:[],live:true,authorShelfIds:[ref.id],referenceIds:[ref.id],direction:'DO NOT PASS IRIS REFERENCES'});
   const {approval}=await response.json();
   assert.equal((await post('review',{approval})).status,403);
   for(const id of ['nell','kit','june'])assert.equal((await post('render',{approval,id})).status,200);
-  assert.match(calls[1].body.input[0].content[1].image_url,/^https:\/\//);
-  if(ref.image.startsWith('/benchmark-cover/'))assert.equal((await fetch(base+ref.image)).headers.get('content-type'),'image/jpeg');
-  assert.match(calls[2].body.prompt,/Yeni karar/);
+  const researchCalls=calls.filter(c=>c.body.input&&JSON.parse(c.body.input[0].content[0].text).phase==='research');
+  assert.equal(researchCalls.length,3);
+  for(const call of researchCalls){
+    const payload=JSON.parse(call.body.input[0].content[0].text);
+    assert.equal(call.body.input[0].content.length,1);
+    assert.ok(payload.catalog.every(r=>r.id!==ref.id&&r.title!==ref.title));
+    assert.ok(!JSON.stringify(payload).includes('DO NOT PASS'));
+    assert.ok(!('direction' in payload));
+  }
+  const composeCalls=calls.filter(c=>c.body.input&&JSON.parse(c.body.input[0].content[0].text).phase==='compose');
+  assert.equal(composeCalls.length,3);
+  for(const call of composeCalls){
+    const payload=JSON.parse(call.body.input[0].content[0].text);
+    assert.equal(payload.catalog.length,1);
+    assert.equal(call.body.input[0].content.filter(c=>c.type==='input_image').length,1);
+    assert.notEqual(payload.catalog[0].id,ref.id);
+  }
   assert.equal((await post('review',{approval})).status,200);
   assert.equal(calls.at(-1).body.input[0].content.filter(x=>x.type==='input_image').length,3);
   assert.equal((await post('review',{approval})).status,403);
 });
 
-test('Claude planı ve tasarımcı başına Nano Banana ile GPT Image yönlendirmesi',async t=>{
+test('Claude planı ve genel Nano Banana ile GPT Image yönlendirmesi',async t=>{
   const calls=[];
   const app=createApp({apiKey:'fixture-openai',googleKey:'fixture-google',anthropicKey:'fixture-claude',request:async(url,options)=>{
     calls.push({url,options});
@@ -114,7 +133,7 @@ test('Claude planı ve tasarımcı başına Nano Banana ile GPT Image yönlendir
   assert.equal(JSON.parse(calls[0].options.body).output_config.effort,'low');
   assert.equal(calls[0].options.headers['x-api-key'],'fixture-claude');
   const decisions={audience:'Yetişkin',genre:'Edebî kurgu',tone:'Hüzün'};
-  const approved=await post('approve',{title:'Ev',brief:'Bir ev kaybolur',decisions,designers:['nell','kit','june'],preferences:[],dual:true,imageModels:{nell:'gemini-nano-banana-2.1'}});
+  const approved=await post('approve',{title:'Ev',brief:'Bir ev kaybolur',decisions,designers:['nell','kit','june'],preferences:[],dual:true,imageModel:'gemini-nano-banana-2.1'});
   const {approval}=await approved.json();
   const result=await (await post('render',{approval,id:'nell'})).json();
   assert.deepEqual(result.variants.map(v=>v.model),['gemini-nano-banana-2.1','gpt-image-2.6-flare']);

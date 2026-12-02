@@ -33,7 +33,7 @@ test('yerel uçtan görsel API çağrısı ve sonuç aktarımı', async t => {
     assert.equal(options.headers.Authorization, 'Bearer test');
     const payload = JSON.parse(options.body);
     assert.equal(payload.size, '1024x1536');
-    assert.equal(payload.model, 'gpt-image-1.5');
+    assert.equal(payload.model, 'gpt-image-2.6-flare');
     assert.equal(payload.prompt, buildPrompt(input));
     return Response.json({data: [{b64_json: 'cG5n'}]});
   }});

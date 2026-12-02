@@ -1,0 +1,64 @@
+{
+  "releases": [
+    {
+      "version": "0.6.0",
+      "date": "2026-12-03",
+      "status": "local-testing",
+      "notes": {
+        "tr": [
+          "Kütüphane yeniden düzenlendi: tek arama alanı, açılıp kapanan filtreler ve sade kapak galerisi.",
+          "Ayarlar altı bölüme ayrıldı; ekip ve model seçimleri sohbetten ayrı panellere taşındı.",
+          "Konuşmalar ve tüm üretim turları bu Mac’te kalıcı saklanır; tarayıcı kayıtları silinmeden taşınır.",
+          "İlk API bağlantısı için adım adım rehber ve kendi çalışma ortamını taşıyan Mac uygulaması."
+        ],
+        "en": [
+          "A quieter library with one search field, collapsible filters and a clean cover gallery.",
+          "Settings now has six sections; team and model selections open in separate panels.",
+          "Conversations and every production round are stored on this Mac. Browser records are migrated without deleting the originals.",
+          "A step-by-step API connection guide and a self-contained Mac app."
+        ]
+      }
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-12-03",
+      "status": "development",
+      "notes": {
+        "tr": [
+          "Türkçe ve İngilizce dil sözlüğü; tutarlı sorular ve yaratıcı kararları ekibe bırakma.",
+          "Bağımsız tasarımcı karakterleri, raf önerileri ve sese duyarlı kayıt göstergesi."
+        ],
+        "en": [
+          "A shared Turkish and English copy dictionary, consistent questions and delegated creative decisions.",
+          "Independent designer personalities, shelf suggestions and an audio-reactive recording indicator."
+        ]
+      }
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-12-02",
+      "status": "development",
+      "notes": {
+        "tr": [
+          "Bağlantı ve model yönetimi ayrıldı; özel ekip, stil kilidi ve çift model üretimi."
+        ],
+        "en": [
+          "Separate connection and model management, flexible teams, style lock and two-model production."
+        ]
+      }
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-01",
+      "status": "released",
+      "notes": {
+        "tr": [
+          "Yerel kapak atölyesi, onaylı üretim akışı ve 2.088 kayıtlık yazılı kapak indeksi."
+        ],
+        "en": [
+          "A local cover workshop, an approval-based production flow and a written index of 2,088 covers."
+        ]
+      }
+    }
+  ]
+}

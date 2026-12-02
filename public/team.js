@@ -1,7 +1,7 @@
 export const team = [
   ['mara','Mara Ellis','Yaratıcı lider','◉','#f56b70','Yazarın tek muhatabı. Metni ve yazarın kararlarını birleştirir.'],
   ['nadia','Nadia Mercer','Stratejist','▣','#84b9cd','Hedef okuru, rafı ve kapak örneklerini inceler.'],
-  ['iris','Iris Bell','Art director','▧','#d6aaed','Üç tasarımcı seçer, kaynak ilkesini yeni kitaba uyarlayan ortak bir brief hazırlar.'],
+  ['iris','Iris Bell','Art director','▧','#d6aaed','Başlangıçta üç tamamlayıcı tasarımcı önerir. Yazarın seçtiği ekibin her üyesine bağımsız bir tasarım sorusu verir; görsel çözümü ve referans seçimini tasarımcıya bırakır.'],
   ['nell','Nell Ayodele','Ressam','✎','#f29954','30. Pazarları ve gündelik jestleri boyar. Fırça izi ve insan sıcaklığı.'],
   ['kit','Kit Navarro','Grafik tasarımcı','✎','#f29954','24. Sahne tasarımı okuyor, atölyeden çok kuliste. Optik oyunlar ve sert kenarlı baskı.'],
   ['martin','Martin Vale','Yayıncılık tasarımcısı','✎','#f29954','41. Raf okunurluğu, tipografi ve tek güçlü simge.'],
